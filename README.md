@@ -2,6 +2,8 @@
 
 A multi-page IPL explorer with richer visuals and timeline journeys.
 
+Live site: https://lavaraju7.github.io/ipl-timecapsule/ (deployed from `app/` on every push to `main`)
+
 ## Pages
 
 - `index.html` - overview dashboard
@@ -29,7 +31,7 @@ This project is static-first (best for IPL data that changes mainly during aucti
 ## Setup
 
 ```bash
-cd C:\Users\91703\projects\ipl-timecapsule
+cd ipl-timecapsule
 python -m pip install -r requirements.txt
 python scripts/build_ipl_dataset.py
 python -m http.server 4173 --directory app
