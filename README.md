@@ -46,7 +46,7 @@ Open [http://localhost:4173](http://localhost:4173)
 
 ## Player photos
 
-Photos come from Wikipedia, and only from pages that are about a cricketer. Answers are stored in `data/raw/wiki_media_cache.json`, so a build only asks about new players. Delete the `playerPages` entry there to look everyone up again (about two minutes).
+Players are matched to Wikidata by their ESPNcricinfo ID (from Cricsheet's people register), which gives their full name, Wikipedia page and a freely licensed photo. Players who never played a match have no ID, so they are looked up by name, and only pages about a cricketer are accepted. Anyone without a free photo gets a team shirt on their profile. Answers are stored in `data/raw/wiki_media_cache.json`, so a build only asks about new players. Delete the `playerPages` entry there to look everyone up again (about two minutes).
 
 ## Tests
 

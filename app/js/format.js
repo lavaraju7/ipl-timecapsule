@@ -28,6 +28,13 @@ export function movement(kind, source) {
   return MOVEMENTS[kind] || 'New to squad';
 }
 
+/** Wikimedia Commons page with a photo's author and licence, or '' if the address isn't a Commons one. */
+export function photoCredit(imageUrl) {
+  const { pathname } = new URL(imageUrl);
+  const file = pathname.match(/\/commons\/thumb\/.\/..\/([^/]+)/)?.[1] ?? pathname.match(/\/commons\/.\/..\/([^/]+)$/)?.[1] ?? pathname.match(/Special:FilePath\/([^/]+)$/)?.[1];
+  return file ? `https://commons.wikimedia.org/wiki/File:${file}` : '';
+}
+
 /** [2008, 2009, 2011] -> "2008–2009, 2011" */
 export function yearRanges(years) {
   const runs = [];

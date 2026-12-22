@@ -1,6 +1,6 @@
 ﻿#!/usr/bin/env python3
 from __future__ import annotations
-import difflib,json,re,zipfile,urllib.parse
+import csv,difflib,io,json,re,zipfile,urllib.parse
 from collections import Counter,defaultdict
 from dataclasses import dataclass
 from datetime import datetime,timezone
@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup
 
 BASE=Path(__file__).resolve().parents[1]
 RAW=BASE/'data'/'raw'; GEN=BASE/'data'/'generated'; APP=BASE/'app'/'data'
-ZIP_URL='https://cricsheet.org/downloads/ipl_json.zip'; ZIP=RAW/'ipl_json.zip'; CACHE=RAW/'wiki_media_cache.json'
+ZIP_URL='https://cricsheet.org/downloads/ipl_json.zip'; PEOPLE_URL='https://cricsheet.org/register/people.csv'; ZIP=RAW/'ipl_json.zip'; CACHE=RAW/'wiki_media_cache.json'
 START=2008; END=int(os.getenv('IPL_END_SEASON',datetime.now().year))
 H={'User-Agent':'Mozilla/5.0 (IPL-Timecapsule/2.0)'}
 TEAM_IDS={'Chennai Super Kings':'csk','Mumbai Indians':'mi','Kolkata Knight Riders':'kkr','Royal Challengers Bengaluru':'rcb','Delhi Capitals':'dc','Delhi Daredevils':'dd','Punjab Kings':'pbks','Kings XI Punjab':'kxip','Rajasthan Royals':'rr','Sunrisers Hyderabad':'srh','Deccan Chargers':'dcg','Kochi Tuskers Kerala':'ktk','Pune Warriors India':'pwi','Rising Pune Supergiant':'rps','Gujarat Lions':'gl','Lucknow Super Giants':'lsg','Gujarat Titans':'gt'}
@@ -21,7 +21,7 @@ TEAM_WIKI={'Chennai Super Kings':'Chennai_Super_Kings','Mumbai Indians':'Mumbai_
 KNOWN=set(TEAM_IDS)
 # Wikipedia name -> Cricsheet name, where matching on names alone fails or picks someone else.
 # A name mapped to itself is a different person from the similarly named Cricsheet player.
-PLAYER_ALIASES={'Vaibhav Sooryavanshi':'V Suryavanshi','Varun Chakravarthy':'CV Varun','Varun Chakaravarthy':'CV Varun','Lasith Malinga':'SL Malinga','Smaran Ravichandran':'R Smaran','Prabhsimran Singh':'P Simran Singh','Dasun Shanaka':'MD Shanaka','Dushmantha Chameera':'PVD Chameera','Wanindu Hasaranga':'PWH de Silva','Kamindu Mendis':'PHKD Mendis','Dinesh Karthik':'KD Karthik','Rasikh Salam Dar':'Rasikh Salam','Digvesh Singh':'DS Rathi','Sai Sudarshan':'B Sai Sudharsan','Rinku Singh':'RK Singh','Darren Bravo':'DM Bravo','Manan Sharma':'Manan Sharma','Sonu Yadav':'Sonu Yadav','Upendra Yadav':'Upendra Yadav','Ajantha Mendis':'BAW Mendis','Jeevan Mendis':'BMAJ Mendis','Albie Morkel':'JA Morkel','Bhanuka Rajapaksa':'PBB Rajapaksa','Brad Hogg':'GB Hogg','Dilhara Fernando':'CRD Fernando','Dimitri Mascarenhas':'AD Mascarenhas','Finn Allen':'FH Allen','Hanuma Vihari':'GH Vihari','Harpreet Singh Bhatia':'Harpreet Singh','Junior Dala':'CJ Dala','Kumar Kartikeya Singh':'K Kartikeya','Kusal Perera':'MDKJ Perera','Lungi Ngidi':'L Ngidi','Mahela Jayawardene':'DPMD Jayawardene','Manav Suthar':'MJ Suthar','Nuwan Kulasekara':'KMDN Kulasekara','Rahul Sharma':'R Sharma','Ross Taylor':'LRPL Taylor','Rusty Theron':'J Theron','Sreesanth':'S Sreesanth','Tejasvi Singh':'T Dahiya','Thisara Perera':'NLTC Perera','Thissara Perera':'NLTC Perera','Veer Pratap Singh':'V Pratap Singh','Angelo Matthews':'AD Mathews','Iqbal Abdullah':'Iqbal Abdulla','Manoj Tiwari':'MK Tiwary','Prithvi Raj Yarra':'Y Prithvi Raj','Sahil Parekh':'SU Parakh','Harnoor Singh':'Harnoor Pannu','Aman Rao':'Aman Rao Perla','Manvanth Kumar L':'Manvanth Kumar','B. Sai Sudharshan':'B Sai Sudharsan','Abhinav Manohar Sadarangani':'A Manohar','Rassie van der Dussen':'HE van der Dussen','Mohammed Arshad Khan':'Arshad Khan','Rasikh Dar':'Rasikh Salam','Hardus Viljoen':'GC Viljoen','Lokesh Rahul':'KL Rahul','Mujeeb Zadran':'Mujeeb Ur Rahman','Wiaan Mulder':'PWA Mulder','Kusal Mendis':'BKG Mendis','Yudhvir Charak':'Yudhvir Singh','Yudhvir Singh Charak':'Yudhvir Singh','Fabian Allen':'FA Allen','Karn Sharma':'KV Sharma','Kshitiz Sharma':'Kshitiz Sharma','Ansh Patel':'Ansh Patel','Akash Vasisht':'Akash Vashist','K. Bhagath Varma':'Bhagath Varma','Emanjot Chahal':'Emanjot Singh Chahal','Swastik Chhikara':'Swastik Chikara','Tajinder Singh Dhillon':'Tajinder Singh','C. Hari Nishanth':'Chezhian Harinishanth','Monu Singh':'Monu Kumar','Javon Searles':'JPR Scantlebury-Searles','Jagadeesan Narayan':'N Jagadeesan','Sai Sudharshan':'B Sai Sudharsan','Mohd Arshad Khan':'Arshad Khan','Baltej Dhanda':'Baltej Singh','K.C.Cariappa':'KC Cariappa','James Pattinson':'JL Pattinson','Saurabh Dubey':'SR Dubey','Srikar Bharat':'KS Bharat'}
+PLAYER_ALIASES={'Vaibhav Sooryavanshi':'V Suryavanshi','Varun Chakravarthy':'CV Varun','Varun Chakaravarthy':'CV Varun','Lasith Malinga':'SL Malinga','Smaran Ravichandran':'R Smaran','Prabhsimran Singh':'P Simran Singh','Dasun Shanaka':'MD Shanaka','Dushmantha Chameera':'PVD Chameera','Wanindu Hasaranga':'PWH de Silva','Kamindu Mendis':'PHKD Mendis','Dinesh Karthik':'KD Karthik','Rasikh Salam Dar':'Rasikh Salam','Digvesh Singh':'DS Rathi','Sai Sudarshan':'B Sai Sudharsan','Rinku Singh':'RK Singh','Darren Bravo':'DM Bravo','Manan Sharma':'Manan Sharma','Sonu Yadav':'Sonu Yadav','Upendra Yadav':'Upendra Yadav','Ajantha Mendis':'BAW Mendis','Jeevan Mendis':'BMAJ Mendis','Albie Morkel':'JA Morkel','Bhanuka Rajapaksa':'PBB Rajapaksa','Brad Hogg':'GB Hogg','Dilhara Fernando':'CRD Fernando','Dimitri Mascarenhas':'AD Mascarenhas','Finn Allen':'FH Allen','Hanuma Vihari':'GH Vihari','Harpreet Singh Bhatia':'Harpreet Singh','Junior Dala':'CJ Dala','Kumar Kartikeya Singh':'K Kartikeya','Kusal Perera':'MDKJ Perera','Lungi Ngidi':'L Ngidi','Mahela Jayawardene':'DPMD Jayawardene','Manav Suthar':'MJ Suthar','Nuwan Kulasekara':'KMDN Kulasekara','Rahul Sharma':'R Sharma','Ross Taylor':'LRPL Taylor','Rusty Theron':'J Theron','Sreesanth':'S Sreesanth','Tejasvi Singh':'T Dahiya','Thisara Perera':'NLTC Perera','Thissara Perera':'NLTC Perera','Veer Pratap Singh':'V Pratap Singh','Angelo Matthews':'AD Mathews','Iqbal Abdullah':'Iqbal Abdulla','Manoj Tiwari':'MK Tiwary','Prithvi Raj Yarra':'Y Prithvi Raj','Sahil Parekh':'SU Parakh','Harnoor Singh':'Harnoor Pannu','Aman Rao':'Aman Rao Perla','Manvanth Kumar L':'Manvanth Kumar','B. Sai Sudharshan':'B Sai Sudharsan','Abhinav Manohar Sadarangani':'A Manohar','Rassie van der Dussen':'HE van der Dussen','Mohammed Arshad Khan':'Arshad Khan','Rasikh Dar':'Rasikh Salam','Hardus Viljoen':'GC Viljoen','Lokesh Rahul':'KL Rahul','Mujeeb Zadran':'Mujeeb Ur Rahman','Wiaan Mulder':'PWA Mulder','Kusal Mendis':'BKG Mendis','Yudhvir Charak':'Yudhvir Singh','Yudhvir Singh Charak':'Yudhvir Singh','Fabian Allen':'FA Allen','Karn Sharma':'KV Sharma','Kshitiz Sharma':'Kshitiz Sharma','Ansh Patel':'Ansh Patel','Akash Vasisht':'Akash Vashist','K. Bhagath Varma':'Bhagath Varma','Emanjot Chahal':'Emanjot Singh Chahal','Swastik Chhikara':'Swastik Chikara','Tajinder Singh Dhillon':'Tajinder Singh','C. Hari Nishanth':'Chezhian Harinishanth','Monu Singh':'Monu Kumar','Javon Searles':'JPR Scantlebury-Searles','Jagadeesan Narayan':'N Jagadeesan','Sai Sudharshan':'B Sai Sudharsan','Mohd Arshad Khan':'Arshad Khan','Baltej Dhanda':'Baltej Singh','K.C.Cariappa':'KC Cariappa','James Pattinson':'JL Pattinson','Saurabh Dubey':'SR Dubey','Srikar Bharat':'KS Bharat','Sagar Trivedi':'Sagar Trivedi','Domnic Joseph':'DJ Muthuswami'}
 MAX_GAP_YEARS=8
 MP={'replacement':5,'right-to-match':4,'trade':3,'auction':2,'retained':1,'inferred':0}
 
@@ -218,9 +218,11 @@ def final_result(info):
     if not winner: return None
     return winner,next(t for t in map(norm_team,info['teams']) if t!=winner)
 
-def full_name(name,spellings):
-    """Name to show people: the most used spelled-out name on Wikipedia, else the Cricsheet one."""
-    if '(' in name or not spellings: return name
+def full_name(name,spellings,page_title=None):
+    """Name to show people: their Wikipedia page's, else their most used squad-list one, else Cricsheet's."""
+    if '(' in name: return name
+    if page_title: return page_title.split(' (')[0]
+    if not spellings: return name
     return max(spellings,key=lambda n:(spellings[n],len(n)))
 
 def match_data():
@@ -274,7 +276,7 @@ def match_data():
                                 if kind=='caught': stats[fn]['catches']+=1
                                 elif kind=='stumped': stats[fn]['stumpings']+=1
                                 elif kind=='run out': stats[fn]['runOuts']+=1
-    return stats,tsp,seasons,finals
+    return stats,tsp,seasons,finals,{n:i for i,n in names.items()}
 
 def build_lookup(stats):
     """Snapshot of Cricsheet players: name -> {season: teams}. Take it before adding Wikipedia-only names."""
@@ -341,26 +343,62 @@ def is_ipl_era_cricketer(page):
 
 def wiki_pages(titles):
     """title -> Wikipedia page for up to 50 titles, waiting when Wikipedia asks us to slow down."""
-    for _ in range(4):
-        r=requests.get('https://en.wikipedia.org/w/api.php',params={'action':'query','format':'json','formatversion':2,'redirects':1,'prop':'pageimages|description','piprop':'thumbnail','pithumbsize':330,'pilimit':50,'titles':'|'.join(titles)},headers=H,timeout=25)
-        if r.status_code!=429: break
-        time.sleep(min(60,int(r.headers.get('Retry-After') or 10)))
-    r.raise_for_status(); q=r.json()['query']; time.sleep(1)
+    q=fetch('https://en.wikipedia.org/w/api.php',params={'action':'query','format':'json','formatversion':2,'redirects':1,'prop':'pageimages|description','piprop':'thumbnail','pithumbsize':330,'pilimit':50,'titles':'|'.join(titles)}).json()['query']; time.sleep(1)
     moved={x['from']:x['to'] for k in ('normalized','redirects') for x in q.get(k,[])}
     found={x['title']:x for x in q['pages']}
     return {t:found.get(moved.get(moved.get(t,t),moved.get(t,t)),{}) for t in titles}
 
-def drop_borrowed_pages(full_names,known):
-    """When two players lead to one page (a redirect), only the one the page is named after keeps it."""
-    owners=Counter(p['wikiUrl'] for p in known.values() if p)
+def fetch(url,**kw):
+    """GET (or POST when `data` is given), waiting when the site asks us to slow down."""
+    for _ in range(4):
+        r=requests.request('POST' if 'data' in kw else 'GET',url,headers=H,timeout=60,**kw)
+        if r.status_code!=429: break
+        time.sleep(min(60,int(r.headers.get('Retry-After') or 10)))
+    r.raise_for_status(); return r
+
+def identify_players(person_ids):
+    """name -> {'title','photo'} from Wikidata, matched on ESPNcricinfo ID so never on a shared name."""
+    register=csv.DictReader(io.StringIO(fetch(PEOPLE_URL).content.decode('utf-8')))
+    cricinfo={r['identifier']:r['key_cricinfo'] for r in register if r['key_cricinfo']}
+    names={cricinfo[i]:n for n,i in person_ids.items() if i in cricinfo}
+    query='SELECT ?id ?photo ?title WHERE { VALUES ?id { '+' '.join(f'"{i}"' for i in sorted(names) if i.isdigit())+' } ?item wdt:P2697 ?id. OPTIONAL { ?item wdt:P18 ?photo } OPTIONAL { ?page schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?title } } ORDER BY ?id ?photo'
+    people={}
+    for row in fetch('https://query.wikidata.org/sparql',data={'query':query,'format':'json'}).json()['results']['bindings']:
+        people.setdefault(names[row['id']['value']],{'title':row.get('title',{}).get('value'),'photo':row.get('photo',{}).get('value')})
+    return people
+
+# Photos no ID leads to, each confirmed from its Commons description. Matching names alone finds namesakes.
+CONFIRMED_PHOTOS={'Aryaman Birla':'Aryaman Birla.jpg'}
+
+def photo_thumbnail(photo):
+    """330px version of a Wikimedia Commons file address."""
+    return photo.replace('http://','https://')+'?width=330' if photo else None
+
+def is_free_photo(url):
+    """Commons holds only free files; anything else may not be reusable. Drawings are flags and logos."""
+    return '/wikipedia/commons/' in url and '.svg' not in url.lower()
+
+def media_from(page):
+    image=(page.get('thumbnail') or {}).get('source') or ''
+    return {'imageUrl':image if is_free_photo(image) else None,'wikiUrl':'https://en.wikipedia.org/wiki/'+urllib.parse.quote(page['title'].replace(' ','_'),safe='_()'),'wikiTitle':page['title']}
+
+def drop_borrowed_pages(full_names,known,people):
+    """When two players lead to one page, only the one it is certainly about, or is named after, keeps it."""
+    owners=Counter(p['wikiUrl'] for p in known.values() if p.get('wikiUrl'))
     for n,p in known.items():
-        if p and owners[p['wikiUrl']]>1 and full_names.get(n)!=p['wikiTitle']: known[n]={}
+        if p.get('wikiUrl') and owners[p['wikiUrl']]>1 and not people.get(n,{}).get('title') and full_names.get(n)!=p['wikiTitle']: known[n]={}
 
-def look_up_players(full_names,known):
-    """Add name -> photo and Wikipedia page to `known`, only for pages certainly about a cricketer.
+def look_up_players(full_names,known,people):
+    """Add name -> photo and Wikipedia page to `known`.
 
-    A player with no such page is stored empty, so later builds only ask about new players.
+    Identified players get their own page. The rest are looked up by name, accepting only pages
+    certainly about a cricketer. Misses are stored empty, so later builds only ask about new players.
     """
+    exact={n:people[n]['title'] for n in full_names if people.get(n,{}).get('title')}
+    todo=[n for n,title in exact.items() if n not in known or known[n].get('identifiedAs')!=title]
+    for i in range(0,len(todo),50):
+        batch=todo[i:i+50]; pages=wiki_pages([exact[n] for n in batch])
+        for n in batch: known[n]={**media_from(pages[exact[n]] or {'title':exact[n]}),'identifiedAs':exact[n]}
     namesakes={n.split(' (')[0] for n in full_names if '(' in n}  # a page title can't say which one it means
     todo=[n for n in full_names if n not in known and '(' not in n and n not in namesakes]
     for suffix in ('',' (cricketer)',' (Indian cricketer)'):
@@ -368,9 +406,13 @@ def look_up_players(full_names,known):
             batch=todo[i:i+50]; pages=wiki_pages([full_names[n]+suffix for n in batch])
             for n in batch:
                 page=pages[full_names[n]+suffix]
-                if is_ipl_era_cricketer(page): known[n]={'imageUrl':(page.get('thumbnail') or {}).get('source'),'wikiUrl':'https://en.wikipedia.org/wiki/'+urllib.parse.quote(page['title'].replace(' ','_'),safe='_()'),'wikiTitle':page['title']}
+                if is_ipl_era_cricketer(page): known[n]=media_from(page)
         todo=[n for n in todo if n not in known]
-    known.update({n:{} for n in todo}); drop_borrowed_pages(full_names,known)
+    known.update({n:{} for n in todo}); drop_borrowed_pages(full_names,known,people)
+    for n,person in people.items():
+        if n in full_names and person.get('photo') and not known.get(n,{}).get('imageUrl'): known.setdefault(n,{})['imageUrl']=photo_thumbnail(person['photo'])
+    for n,file in CONFIRMED_PHOTOS.items():
+        if n in full_names: known.setdefault(n,{})['imageUrl']=photo_thumbnail('https://commons.wikimedia.org/wiki/Special:FilePath/'+urllib.parse.quote(file))
 
 def season_caps(y):
     s=BeautifulSoup(get(f'https://en.wikipedia.org/wiki/{y}_Indian_Premier_League').text,'html.parser')
@@ -398,7 +440,7 @@ def pstr(v,raw):
     return f'{v/100:.2f} crore' if v>=100 else f'{v:.0f} lakh'
 
 def build():
-    ensure_zip(); cache=load_cache(); stats,tsp,seasons,finals=match_data(); lookup=build_lookup(stats)
+    ensure_zip(); cache=load_cache(); stats,tsp,seasons,finals,person_ids=match_data(); lookup=build_lookup(stats)
     tx=[]; spellings=defaultdict(Counter)
     for y in range(START,END+1):
         try:
@@ -428,9 +470,11 @@ def build():
         if c.get('purpleCap',{}).get('playerName'):
             p=resolve(c['purpleCap']['playerName'],lookup,c['year']); c['purpleCap']['playerName']=p; c['purpleCap']['playerId']=ids.get(p,slug(p)); capcnt[p]['purple']+=1
     tmedia={t:team_media(t,cache) for t in KNOWN}
-    full_names={p:full_name(p,spellings[p]) for p in players}
+    try: cache['people']=identify_players(person_ids)
+    except requests.RequestException as e: print('Player identities not refreshed:',e)
+    people=cache.get('people',{}); full_names={p:full_name(p,spellings[p],people.get(p,{}).get('title')) for p in players}
     cache.pop('players',None); photos=cache.setdefault('playerPages',{})
-    try: look_up_players(full_names,photos)
+    try: look_up_players(full_names,photos,people)
     except requests.RequestException as e: print('Player photos not refreshed:',e)
     save_cache(cache)
     seasons_out=[]

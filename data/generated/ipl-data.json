@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "IPL Timecapsule",
-    "generatedAt": "2026-12-22T11:10:20.369487+00:00",
+    "generatedAt": "2026-12-22T12:31:48.934816+00:00",
     "seasonRange": {
       "start": 2008,
       "end": 2027
@@ -341,7 +341,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Sanjay_Bangar_%28Indian_Cricket_team_training_SCG_2015%29.jpg/330px-Sanjay_Bangar_%28Indian_Cricket_team_training_SCG_2015%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sb-styris",
@@ -421,7 +421,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Brett_Geeves.jpg/330px-Brett_Geeves.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "dl-vettori",
@@ -448,7 +448,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Glenn_McGrath_Portrait%2C_2011%2C_jjron.jpg/330px-Glenn_McGrath_Portrait%2C_2011%2C_jjron.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "kd-karthik",
@@ -708,7 +708,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Katich2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
             },
             {
               "playerId": "tm-srivastava",
@@ -967,7 +967,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Andre_Nel_Bfdefence.jpg/330px-Andre_Nel_Bfdefence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "am-nayar",
@@ -1012,7 +1012,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dominic_Thornley.jpg/330px-Dominic_Thornley.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "dr-smith",
@@ -1048,7 +1048,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Luke_Ronchi_2010.jpg/330px-Luke_Ronchi_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "ma-khote",
@@ -1200,7 +1200,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/DARREN_LEHMANN_%2811704808373%29_%28cropped%29.jpg/330px-DARREN_LEHMANN_%2811704808373%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "gc-smith",
@@ -1281,7 +1281,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg/330px-Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sk-trivedi",
@@ -1361,7 +1361,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anil_Kumble_%281%29.jpg/330px-Anil_Kumble_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "aa-noffke",
@@ -1370,7 +1370,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ashley_Noffke_2010.jpg/330px-Ashley_Noffke_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "abdur-razzak",
@@ -1514,7 +1514,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sunil_Joshi_in_2013.jpg/330px-Sunil_Joshi_in_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sp-goswami",
@@ -1541,7 +1541,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Waseem_Jaffer.jpg/330px-Waseem_Jaffer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "z-khan",
@@ -1598,7 +1598,7 @@
               "priceInLakh": 0.5,
               "priceLabel": "$50,000",
               "source": "https://en.wikipedia.org/wiki/List_of_2009_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "ja-morkel",
@@ -2261,7 +2261,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Katich2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
             },
             {
               "playerId": "t-kohli",
@@ -2521,7 +2521,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Sanjay_Bangar_%28Indian_Cricket_team_training_SCG_2015%29.jpg/330px-Sanjay_Bangar_%28Indian_Cricket_team_training_SCG_2015%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sc-ganguly",
@@ -2646,7 +2646,7 @@
               "priceInLakh": 9.5,
               "priceLabel": "$950,000",
               "source": "https://en.wikipedia.org/wiki/List_of_2009_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "jaydev-shah",
@@ -2673,7 +2673,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Luke_Ronchi_2010.jpg/330px-Luke_Ronchi_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "mohammad-ashraful",
@@ -2736,7 +2736,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sr-tendulkar",
@@ -2942,7 +2942,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg/330px-Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sd-chitnis",
@@ -3022,7 +3022,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anil_Kumble_%281%29.jpg/330px-Anil_Kumble_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "a-mithun",
@@ -3229,7 +3229,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Waseem_Jaffer.jpg/330px-Waseem_Jaffer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             }
           ]
         }
@@ -3286,7 +3286,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "ja-morkel",
@@ -4290,7 +4290,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Rohan_Gavaskar.jpg/330px-Rohan_Gavaskar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sc-ganguly",
@@ -4433,7 +4433,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "ka-pollard",
@@ -4478,7 +4478,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sr-tendulkar",
@@ -4702,7 +4702,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg/330px-Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sb-wagh",
@@ -4773,7 +4773,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anil_Kumble_%281%29.jpg/330px-Anil_Kumble_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "a-mithun",
@@ -5037,7 +5037,7 @@
               "priceInLakh": 0.5,
               "priceLabel": "$50,000",
               "source": "https://en.wikipedia.org/wiki/List_of_2011_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "ja-morkel",
@@ -5315,7 +5315,7 @@
               "priceInLakh": 3.0,
               "priceLabel": "$300,000",
               "source": "https://en.wikipedia.org/wiki/List_of_2011_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "kc-sangakkara",
@@ -5664,7 +5664,7 @@
               "priceInLakh": 1.0,
               "priceLabel": "$100,000",
               "source": "https://en.wikipedia.org/wiki/List_of_2011_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "dj-hussey",
@@ -5915,7 +5915,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": "https://upload.wikimedia.org/wikipedia/en/6/64/Parameswaran_Prasanth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+              "playerImage": null
             },
             {
               "playerId": "p-prasanth",
@@ -6363,7 +6363,7 @@
               "priceInLakh": 5.0,
               "priceLabel": "$500,000",
               "source": "https://en.wikipedia.org/wiki/List_of_2011_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sr-tendulkar",
@@ -6802,7 +6802,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg/330px-Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sk-trivedi",
@@ -7017,7 +7017,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ryan_Ninan.jpg/330px-Ryan_Ninan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "rr-rossouw",
@@ -7415,7 +7415,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "kc-sangakkara",
@@ -7782,7 +7782,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "dj-hussey",
@@ -8320,7 +8320,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sr-tendulkar",
@@ -8893,7 +8893,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "https://en.wikipedia.org/wiki/List_of_2012_Indian_Premier_League_personnel_changes",
-              "playerImage": "https://upload.wikimedia.org/wikipedia/en/6/64/Parameswaran_Prasanth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+              "playerImage": null
             },
             {
               "playerId": "r-vinay-kumar",
@@ -9246,7 +9246,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ben_Rohrer.jpg/330px-Ben_Rohrer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "bmaj-mendis",
@@ -9479,7 +9479,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "dj-hussey",
@@ -9533,7 +9533,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/20251224_Michael_Neser_01.jpg/330px-20251224_Michael_Neser_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "ms-gony",
@@ -10035,7 +10035,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sr-tendulkar",
@@ -11021,7 +11021,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Casual_look_of_Thalaivan_2014-02-10_00-07.jpg/330px-Casual_look_of_Thalaivan_2014-02-10_00-07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             }
           ]
         }
@@ -11302,7 +11302,7 @@
               "priceInLakh": 220.0,
               "priceLabel": "220 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2014_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "kd-karthik",
@@ -11517,7 +11517,7 @@
               "priceInLakh": 1250.0,
               "priceLabel": "1250 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2014_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "gj-bailey",
@@ -11526,7 +11526,7 @@
               "priceInLakh": 325.0,
               "priceLabel": "325 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2014_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "gj-maxwell",
@@ -12073,7 +12073,7 @@
               "priceInLakh": 950.0,
               "priceLabel": "950 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2014_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "sushant-marathe",
@@ -12709,7 +12709,7 @@
               "priceInLakh": 30.0,
               "priceLabel": "30 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2014_Indian_Premier_League_personnel_changes",
-              "playerImage": "https://upload.wikimedia.org/wikipedia/en/6/64/Parameswaran_Prasanth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+              "playerImage": null
             },
             {
               "playerId": "parvez-rasool",
@@ -13014,15 +13014,6 @@
               "playerId": "dj-muthuswami",
               "playerName": "DJ Muthuswami",
               "acquisition": "auction",
-              "priceInLakh": null,
-              "priceLabel": null,
-              "source": "inferred-from-rosters",
-              "playerImage": null
-            },
-            {
-              "playerId": "domnic-joseph",
-              "playerName": "Domnic Joseph",
-              "acquisition": "auction",
               "priceInLakh": 75.0,
               "priceLabel": "75 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2015_Indian_Premier_League_personnel_changes",
@@ -13080,7 +13071,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "kk-jiyas",
@@ -13241,7 +13232,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "gj-bailey",
@@ -13250,7 +13241,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "gj-maxwell",
@@ -13851,7 +13842,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "ubt-chand",
@@ -13997,15 +13988,6 @@
               "playerImage": null
             },
             {
-              "playerId": "sk-trivedi",
-              "playerName": "SK Trivedi",
-              "acquisition": "auction",
-              "priceInLakh": 10.0,
-              "priceLabel": "10 lakh",
-              "source": "https://en.wikipedia.org/wiki/List_of_2015_Indian_Premier_League_personnel_changes",
-              "playerImage": null
-            },
-            {
               "playerId": "spd-smith",
               "playerName": "SPD Smith",
               "acquisition": "retained",
@@ -14040,6 +14022,15 @@
               "priceLabel": null,
               "source": "inferred-from-rosters",
               "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sanju_Samson_in_PMO_New_Delhi.jpg/330px-Sanju_Samson_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+            },
+            {
+              "playerId": "sagar-trivedi",
+              "playerName": "Sagar Trivedi",
+              "acquisition": "auction",
+              "priceInLakh": 10.0,
+              "priceLabel": "10 lakh",
+              "source": "https://en.wikipedia.org/wiki/List_of_2015_Indian_Premier_League_personnel_changes",
+              "playerImage": null
             },
             {
               "playerId": "tg-southee",
@@ -14580,7 +14571,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "joel-paris",
@@ -15001,7 +14992,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "f-behardien",
@@ -15673,7 +15664,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "https://en.wikipedia.org/wiki/List_of_2016_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "i-sharma",
@@ -16806,7 +16797,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "djg-sammy",
@@ -17389,7 +17380,7 @@
               "priceInLakh": null,
               "priceLabel": null,
               "source": "inferred-from-rosters",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "ss-tiwary",
@@ -18647,7 +18638,7 @@
               "priceInLakh": 300.0,
               "priceLabel": "300 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2018_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "kk-nair",
@@ -19059,7 +19050,7 @@
               "priceInLakh": 100.0,
               "priceLabel": "100 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2018_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "ka-pollard",
@@ -19247,7 +19238,7 @@
               "priceInLakh": 30.0,
               "priceLabel": "30 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2018_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Aryaman%20Birla.jpg?width=330"
             },
             {
               "playerId": "b-laughlin",
@@ -20479,7 +20470,7 @@
               "priceInLakh": 300.0,
               "priceLabel": "₹ 3 crore (US$320,490.00)",
               "source": "https://en.wikipedia.org/wiki/List_of_2019_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "dg-nalkande",
@@ -21089,7 +21080,7 @@
               "priceInLakh": 200.0,
               "priceLabel": "200 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2019_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "yuvraj-singh",
@@ -21133,7 +21124,7 @@
               "priceInLakh": 30.0,
               "priceLabel": "₹ 30 lakh (US$32,049.00)",
               "source": "https://en.wikipedia.org/wiki/List_of_2019_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Aryaman%20Birla.jpg?width=330"
             },
             {
               "playerId": "ba-stokes",
@@ -22939,7 +22930,7 @@
               "priceInLakh": 200.0,
               "priceLabel": "₹ 2 crore (US$213,660.00)",
               "source": "https://en.wikipedia.org/wiki/List_of_2020_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "ss-tiwary",
@@ -23028,7 +23019,7 @@
               "priceInLakh": 75.0,
               "priceLabel": "75 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2020_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "jc-archer",
@@ -25022,7 +25013,7 @@
               "priceInLakh": 75.0,
               "priceLabel": "₹ 75 lakh (US$80,000)",
               "source": "https://en.wikipedia.org/wiki/List_of_2021_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "e-lewis",
@@ -26228,7 +26219,7 @@
               "priceInLakh": 20.0,
               "priceLabel": "20 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2022_Indian_Premier_League_personnel_changes",
-              "playerImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+              "playerImage": null
             },
             {
               "playerId": "yv-dhull",
@@ -26281,7 +26272,7 @@
               "priceInLakh": 300.0,
               "priceLabel": "300 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2022_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "dg-nalkande",
@@ -28598,7 +28589,7 @@
               "priceInLakh": 20.0,
               "priceLabel": "₹20 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2023_Indian_Premier_League_personnel_changes",
-              "playerImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+              "playerImage": null
             },
             {
               "playerId": "yv-dhull",
@@ -28651,7 +28642,7 @@
               "priceInLakh": 300.0,
               "priceLabel": "₹3 crore",
               "source": "https://en.wikipedia.org/wiki/List_of_2023_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "dg-nalkande",
@@ -31049,7 +31040,7 @@
               "priceInLakh": 100.0,
               "priceLabel": "100 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes",
-              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sumit_kumar3.jpg/330px-Sumit_kumar3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+              "playerImage": null
             },
             {
               "playerId": "swastik-chikara",
@@ -31076,7 +31067,7 @@
               "priceInLakh": 20.0,
               "priceLabel": "₹ 20 lakh (US$21,000)",
               "source": "https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes",
-              "playerImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+              "playerImage": null
             },
             {
               "playerId": "yv-dhull",
@@ -31138,7 +31129,7 @@
               "priceInLakh": 300.0,
               "priceLabel": "₹ 3 crore (US$320,000)",
               "source": "https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "dg-nalkande",
@@ -34100,7 +34091,7 @@
               "priceInLakh": 750.0,
               "priceLabel": "750 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2025_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "ds-rathi",
@@ -35798,7 +35789,7 @@
               "priceInLakh": 200.0,
               "priceLabel": "200 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "ka-jamieson",
@@ -37708,7 +37699,7 @@
               "priceInLakh": 30.0,
               "priceLabel": "30 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes",
-              "playerImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+              "playerImage": null
             },
             {
               "playerId": "vihaan-malhotra",
@@ -38312,7 +38303,7 @@
               "priceInLakh": 200.0,
               "priceLabel": "₹ 2 crore (US$210,000)",
               "source": "https://en.wikipedia.org/wiki/List_of_2027_Indian_Premier_League_personnel_changes",
-              "playerImage": null
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
             },
             {
               "playerId": "jd-unadkat",
@@ -40087,7 +40078,7 @@
               "priceInLakh": 30.0,
               "priceLabel": "₹ 30 lakh (US$32,000)",
               "source": "https://en.wikipedia.org/wiki/List_of_2027_Indian_Premier_League_personnel_changes",
-              "playerImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+              "playerImage": null
             },
             {
               "playerId": "yash-dayal",
@@ -40520,7 +40511,7 @@
             {
               "playerId": "gj-bailey",
               "playerName": "GJ Bailey",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "$50,000",
               "source": "https://en.wikipedia.org/wiki/List_of_2009_Indian_Premier_League_personnel_changes"
@@ -40677,7 +40668,7 @@
             {
               "playerId": "gj-bailey",
               "playerName": "GJ Bailey",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -40882,7 +40873,7 @@
             {
               "playerId": "gj-bailey",
               "playerName": "GJ Bailey",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "$50,000",
               "source": "https://en.wikipedia.org/wiki/List_of_2011_Indian_Premier_League_personnel_changes"
@@ -43989,7 +43980,7 @@
             {
               "playerId": "sb-bangar",
               "playerName": "SB Bangar",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Sanjay_Bangar_%28Indian_Cricket_team_training_SCG_2015%29.jpg/330px-Sanjay_Bangar_%28Indian_Cricket_team_training_SCG_2015%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -44476,7 +44467,7 @@
             {
               "playerId": "jp-duminy",
               "playerName": "JP Duminy",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "$300,000",
               "source": "https://en.wikipedia.org/wiki/List_of_2011_Indian_Premier_League_personnel_changes"
@@ -44681,7 +44672,7 @@
             {
               "playerId": "jp-duminy",
               "playerName": "JP Duminy",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -45597,7 +45588,7 @@
             {
               "playerId": "vicky-ostwal",
               "playerName": "Vicky Ostwal",
-              "playerImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "playerImage": null,
               "acquisition": "auction",
               "priceLabel": "20 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2022_Indian_Premier_League_personnel_changes"
@@ -45818,7 +45809,7 @@
             {
               "playerId": "vicky-ostwal",
               "playerName": "Vicky Ostwal",
-              "playerImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "playerImage": null,
               "acquisition": "retained",
               "priceLabel": "₹20 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2023_Indian_Premier_League_personnel_changes"
@@ -46023,7 +46014,7 @@
             {
               "playerId": "sumit-kumar",
               "playerName": "Sumit Kumar",
-              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sumit_kumar3.jpg/330px-Sumit_kumar3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "playerImage": null,
               "acquisition": "auction",
               "priceLabel": "100 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes"
@@ -46047,7 +46038,7 @@
             {
               "playerId": "vicky-ostwal",
               "playerName": "Vicky Ostwal",
-              "playerImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "playerImage": null,
               "acquisition": "retained",
               "priceLabel": "₹ 20 lakh (US$21,000)",
               "source": "https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes"
@@ -46321,7 +46312,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "200 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes"
@@ -46526,7 +46517,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "retained",
               "priceLabel": "₹ 2 crore (US$210,000)",
               "source": "https://en.wikipedia.org/wiki/List_of_2027_Indian_Premier_League_personnel_changes"
@@ -46715,7 +46706,7 @@
             {
               "playerId": "b-geeves",
               "playerName": "B Geeves",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Brett_Geeves.jpg/330px-Brett_Geeves.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -46739,7 +46730,7 @@
             {
               "playerId": "gd-mcgrath",
               "playerName": "GD McGrath",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Glenn_McGrath_Portrait%2C_2011%2C_jjron.jpg/330px-Glenn_McGrath_Portrait%2C_2011%2C_jjron.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -47620,7 +47611,7 @@
             {
               "playerId": "bj-rohrer",
               "playerName": "BJ Rohrer",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ben_Rohrer.jpg/330px-Ben_Rohrer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -47825,7 +47816,7 @@
             {
               "playerId": "jp-duminy",
               "playerName": "JP Duminy",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "220 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2014_Indian_Premier_League_personnel_changes"
@@ -48007,14 +47998,6 @@
               "playerId": "dj-muthuswami",
               "playerName": "DJ Muthuswami",
               "playerImage": null,
-              "acquisition": "inferred",
-              "priceLabel": null,
-              "source": "cricsheet-match-roster"
-            },
-            {
-              "playerId": "domnic-joseph",
-              "playerName": "Domnic Joseph",
-              "playerImage": null,
               "acquisition": "auction",
               "priceLabel": "75 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2015_Indian_Premier_League_personnel_changes"
@@ -48062,7 +48045,7 @@
             {
               "playerId": "jp-duminy",
               "playerName": "JP Duminy",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -48235,7 +48218,7 @@
             {
               "playerId": "jp-duminy",
               "playerName": "JP Duminy",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -49252,7 +49235,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "300 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2022_Indian_Premier_League_personnel_changes"
@@ -49449,7 +49432,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "retained",
               "priceLabel": "₹3 crore",
               "source": "https://en.wikipedia.org/wiki/List_of_2023_Indian_Premier_League_personnel_changes"
@@ -49670,7 +49653,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "retained",
               "priceLabel": "₹ 3 crore (US$320,000)",
               "source": "https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes"
@@ -50634,7 +50617,7 @@
             {
               "playerId": "sm-katich",
               "playerName": "SM Katich",
-              "playerImage": null,
+              "playerImage": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Katich2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -50799,7 +50782,7 @@
             {
               "playerId": "sm-katich",
               "playerName": "SM Katich",
-              "playerImage": null,
+              "playerImage": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Katich2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -51097,7 +51080,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "replacement",
               "priceLabel": "$100,000",
               "source": "https://en.wikipedia.org/wiki/List_of_2011_Indian_Premier_League_personnel_changes"
@@ -51294,7 +51277,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -51483,7 +51466,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -51531,7 +51514,7 @@
             {
               "playerId": "mg-neser",
               "playerName": "MG Neser",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/20251224_Michael_Neser_01.jpg/330px-20251224_Michael_Neser_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -51656,7 +51639,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "retained",
               "priceLabel": "1250 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2014_Indian_Premier_League_personnel_changes"
@@ -51664,7 +51647,7 @@
             {
               "playerId": "gj-bailey",
               "playerName": "GJ Bailey",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "325 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2014_Indian_Premier_League_personnel_changes"
@@ -51837,7 +51820,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -51845,7 +51828,7 @@
             {
               "playerId": "gj-bailey",
               "playerName": "GJ Bailey",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -52010,7 +51993,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -52183,7 +52166,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -52420,7 +52403,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "300 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2018_Indian_Premier_League_personnel_changes"
@@ -52577,7 +52560,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "retained",
               "priceLabel": "₹ 3 crore (US$320,490.00)",
               "source": "https://en.wikipedia.org/wiki/List_of_2019_Indian_Premier_League_personnel_changes"
@@ -53011,7 +52994,7 @@
             {
               "playerId": "p-parameswaran",
               "playerName": "P Parameswaran",
-              "playerImage": "https://upload.wikimedia.org/wikipedia/en/6/64/Parameswaran_Prasanth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "playerImage": null,
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -53445,7 +53428,7 @@
             {
               "playerId": "sb-bangar",
               "playerName": "SB Bangar",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Sanjay_Bangar_%28Indian_Cricket_team_training_SCG_2015%29.jpg/330px-Sanjay_Bangar_%28Indian_Cricket_team_training_SCG_2015%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -53658,7 +53641,7 @@
             {
               "playerId": "rs-gavaskar",
               "playerName": "RS Gavaskar",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Rohan_Gavaskar.jpg/330px-Rohan_Gavaskar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -57675,7 +57658,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "750 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2025_Indian_Premier_League_personnel_changes"
@@ -58258,7 +58241,7 @@
             {
               "playerId": "a-nel",
               "playerName": "A Nel",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Andre_Nel_Bfdefence.jpg/330px-Andre_Nel_Bfdefence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -58298,7 +58281,7 @@
             {
               "playerId": "dj-thornely",
               "playerName": "DJ Thornely",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dominic_Thornley.jpg/330px-Dominic_Thornley.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -58330,7 +58313,7 @@
             {
               "playerId": "l-ronchi",
               "playerName": "L Ronchi",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Luke_Ronchi_2010.jpg/330px-Luke_Ronchi_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -58503,7 +58486,7 @@
             {
               "playerId": "jp-duminy",
               "playerName": "JP Duminy",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "$950,000",
               "source": "https://en.wikipedia.org/wiki/List_of_2009_Indian_Premier_League_personnel_changes"
@@ -58527,7 +58510,7 @@
             {
               "playerId": "l-ronchi",
               "playerName": "L Ronchi",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Luke_Ronchi_2010.jpg/330px-Luke_Ronchi_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -58583,7 +58566,7 @@
             {
               "playerId": "sl-malinga",
               "playerName": "SL Malinga",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -58724,7 +58707,7 @@
             {
               "playerId": "jp-duminy",
               "playerName": "JP Duminy",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -58764,7 +58747,7 @@
             {
               "playerId": "sl-malinga",
               "playerName": "SL Malinga",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -58953,7 +58936,7 @@
             {
               "playerId": "sl-malinga",
               "playerName": "SL Malinga",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "retained",
               "priceLabel": "$500,000",
               "source": "https://en.wikipedia.org/wiki/List_of_2011_Indian_Premier_League_personnel_changes"
@@ -59158,7 +59141,7 @@
             {
               "playerId": "sl-malinga",
               "playerName": "SL Malinga",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -59355,7 +59338,7 @@
             {
               "playerId": "sl-malinga",
               "playerName": "SL Malinga",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -59544,7 +59527,7 @@
             {
               "playerId": "sl-malinga",
               "playerName": "SL Malinga",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "retained",
               "priceLabel": "950 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2014_Indian_Premier_League_personnel_changes"
@@ -59781,7 +59764,7 @@
             {
               "playerId": "sl-malinga",
               "playerName": "SL Malinga",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -60143,7 +60126,7 @@
             {
               "playerId": "sl-malinga",
               "playerName": "SL Malinga",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -60252,7 +60235,7 @@
             {
               "playerId": "jp-duminy",
               "playerName": "JP Duminy",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "100 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2018_Indian_Premier_League_personnel_changes"
@@ -60593,7 +60576,7 @@
             {
               "playerId": "sl-malinga",
               "playerName": "SL Malinga",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "200 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2019_Indian_Premier_League_personnel_changes"
@@ -60790,7 +60773,7 @@
             {
               "playerId": "sl-malinga",
               "playerName": "SL Malinga",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "retained",
               "priceLabel": "₹ 2 crore (US$213,660.00)",
               "source": "https://en.wikipedia.org/wiki/List_of_2020_Indian_Premier_League_personnel_changes"
@@ -64552,7 +64535,7 @@
             {
               "playerId": "ds-lehmann",
               "playerName": "DS Lehmann",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/DARREN_LEHMANN_%2811704808373%29_%28cropped%29.jpg/330px-DARREN_LEHMANN_%2811704808373%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -64624,7 +64607,7 @@
             {
               "playerId": "sa-asnodkar",
               "playerName": "SA Asnodkar",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg/330px-Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -64821,7 +64804,7 @@
             {
               "playerId": "sa-asnodkar",
               "playerName": "SA Asnodkar",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg/330px-Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -65034,7 +65017,7 @@
             {
               "playerId": "sa-asnodkar",
               "playerName": "SA Asnodkar",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg/330px-Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -65223,7 +65206,7 @@
             {
               "playerId": "sa-asnodkar",
               "playerName": "SA Asnodkar",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg/330px-Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -65961,14 +65944,6 @@
               "source": "cricsheet-match-roster"
             },
             {
-              "playerId": "sk-trivedi",
-              "playerName": "SK Trivedi",
-              "playerImage": null,
-              "acquisition": "auction",
-              "priceLabel": "10 lakh",
-              "source": "https://en.wikipedia.org/wiki/List_of_2015_Indian_Premier_League_personnel_changes"
-            },
-            {
               "playerId": "spd-smith",
               "playerName": "SPD Smith",
               "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/STEVE_SMITH_%2811705303043%29.jpg/330px-STEVE_SMITH_%2811705303043%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -65999,6 +65974,14 @@
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
+            },
+            {
+              "playerId": "sagar-trivedi",
+              "playerName": "Sagar Trivedi",
+              "playerImage": null,
+              "acquisition": "auction",
+              "priceLabel": "10 lakh",
+              "source": "https://en.wikipedia.org/wiki/List_of_2015_Indian_Premier_League_personnel_changes"
             },
             {
               "playerId": "tg-southee",
@@ -66040,7 +66023,7 @@
             {
               "playerId": "aryaman-birla",
               "playerName": "Aryaman Birla",
-              "playerImage": null,
+              "playerImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Aryaman%20Birla.jpg?width=330",
               "acquisition": "auction",
               "priceLabel": "30 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2018_Indian_Premier_League_personnel_changes"
@@ -66237,7 +66220,7 @@
             {
               "playerId": "aryaman-birla",
               "playerName": "Aryaman Birla",
-              "playerImage": null,
+              "playerImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Aryaman%20Birla.jpg?width=330",
               "acquisition": "retained",
               "priceLabel": "₹ 30 lakh (US$32,049.00)",
               "source": "https://en.wikipedia.org/wiki/List_of_2019_Indian_Premier_League_personnel_changes"
@@ -66474,7 +66457,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "auction",
               "priceLabel": "75 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2020_Indian_Premier_League_personnel_changes"
@@ -66679,7 +66662,7 @@
             {
               "playerId": "da-miller",
               "playerName": "DA Miller",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "retained",
               "priceLabel": "₹ 75 lakh (US$80,000)",
               "source": "https://en.wikipedia.org/wiki/List_of_2021_Indian_Premier_League_personnel_changes"
@@ -68154,7 +68137,7 @@
             {
               "playerId": "gj-bailey",
               "playerName": "GJ Bailey",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "replacement",
               "priceLabel": null,
               "source": "https://en.wikipedia.org/wiki/List_of_2016_Indian_Premier_League_personnel_changes"
@@ -68500,7 +68483,7 @@
             {
               "playerId": "a-kumble",
               "playerName": "A Kumble",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anil_Kumble_%281%29.jpg/330px-Anil_Kumble_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -68508,7 +68491,7 @@
             {
               "playerId": "aa-noffke",
               "playerName": "AA Noffke",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ashley_Noffke_2010.jpg/330px-Ashley_Noffke_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -68636,7 +68619,7 @@
             {
               "playerId": "sb-joshi",
               "playerName": "SB Joshi",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sunil_Joshi_in_2013.jpg/330px-Sunil_Joshi_in_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -68660,7 +68643,7 @@
             {
               "playerId": "w-jaffer",
               "playerName": "W Jaffer",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Waseem_Jaffer.jpg/330px-Waseem_Jaffer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -68681,7 +68664,7 @@
             {
               "playerId": "a-kumble",
               "playerName": "A Kumble",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anil_Kumble_%281%29.jpg/330px-Anil_Kumble_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -68865,7 +68848,7 @@
             {
               "playerId": "w-jaffer",
               "playerName": "W Jaffer",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Waseem_Jaffer.jpg/330px-Waseem_Jaffer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -68878,7 +68861,7 @@
             {
               "playerId": "a-kumble",
               "playerName": "A Kumble",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anil_Kumble_%281%29.jpg/330px-Anil_Kumble_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -69195,7 +69178,7 @@
             {
               "playerId": "r-ninan",
               "playerName": "R Ninan",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ryan_Ninan.jpg/330px-Ryan_Ninan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -69368,7 +69351,7 @@
             {
               "playerId": "p-parameswaran",
               "playerName": "P Parameswaran",
-              "playerImage": "https://upload.wikimedia.org/wikipedia/en/6/64/Parameswaran_Prasanth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "playerImage": null,
               "acquisition": "replacement",
               "priceLabel": null,
               "source": "https://en.wikipedia.org/wiki/List_of_2012_Indian_Premier_League_personnel_changes"
@@ -72302,7 +72285,7 @@
             {
               "playerId": "vicky-ostwal",
               "playerName": "Vicky Ostwal",
-              "playerImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "playerImage": null,
               "acquisition": "auction",
               "priceLabel": "30 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes"
@@ -72515,7 +72498,7 @@
             {
               "playerId": "vicky-ostwal",
               "playerName": "Vicky Ostwal",
-              "playerImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+              "playerImage": null,
               "acquisition": "retained",
               "priceLabel": "₹ 30 lakh (US$32,000)",
               "source": "https://en.wikipedia.org/wiki/List_of_2027_Indian_Premier_League_personnel_changes"
@@ -72720,7 +72703,7 @@
             {
               "playerId": "x-thalaivan-sargunam",
               "playerName": "X Thalaivan Sargunam",
-              "playerImage": null,
+              "playerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Casual_look_of_Thalaivan_2014-02-10_00-07.jpg/330px-Casual_look_of_Thalaivan_2014-02-10_00-07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
               "acquisition": "inferred",
               "priceLabel": null,
               "source": "cricsheet-match-roster"
@@ -72877,7 +72860,7 @@
             {
               "playerId": "p-parameswaran",
               "playerName": "P Parameswaran",
-              "playerImage": "https://upload.wikimedia.org/wikipedia/en/6/64/Parameswaran_Prasanth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+              "playerImage": null,
               "acquisition": "auction",
               "priceLabel": "30 lakh",
               "source": "https://en.wikipedia.org/wiki/List_of_2014_Indian_Premier_League_personnel_changes"
@@ -75737,9 +75720,9 @@
     {
       "id": "a-chandila",
       "name": "A Chandila",
-      "fullName": "A Chandila",
+      "fullName": "Ajit Chandila",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ajit_Chandila",
       "stats": {
         "matches": 12,
         "innings": 2,
@@ -75788,9 +75771,9 @@
     {
       "id": "a-chopra",
       "name": "A Chopra",
-      "fullName": "A Chopra",
+      "fullName": "Aakash Chopra",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Aakash_Chopra",
       "stats": {
         "matches": 7,
         "innings": 6,
@@ -76052,9 +76035,9 @@
     {
       "id": "a-kumble",
       "name": "A Kumble",
-      "fullName": "A Kumble",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Anil Kumble",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anil_Kumble_%281%29.jpg/330px-Anil_Kumble_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Anil_Kumble",
       "stats": {
         "matches": 42,
         "innings": 15,
@@ -76715,9 +76698,9 @@
     {
       "id": "a-nel",
       "name": "A Nel",
-      "fullName": "A Nel",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "André Nel",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Andre_Nel_Bfdefence.jpg/330px-Andre_Nel_Bfdefence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Andr%C3%A9_Nel",
       "stats": {
         "matches": 1,
         "innings": 0,
@@ -76940,9 +76923,9 @@
     {
       "id": "a-singh",
       "name": "A Singh",
-      "fullName": "A Singh",
+      "fullName": "Amit Singh",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Amit_Singh_(cricketer)",
       "stats": {
         "matches": 23,
         "innings": 5,
@@ -77111,9 +77094,9 @@
     {
       "id": "a-uniyal",
       "name": "A Uniyal",
-      "fullName": "A Uniyal",
+      "fullName": "Amit Uniyal",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Amit_Uniyal",
       "stats": {
         "matches": 2,
         "innings": 2,
@@ -77249,9 +77232,9 @@
     {
       "id": "aa-bilakhia",
       "name": "AA Bilakhia",
-      "fullName": "AA Bilakhia",
+      "fullName": "Azhar Bilakhia",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Azhar_Bilakhia",
       "stats": {
         "matches": 7,
         "innings": 7,
@@ -77300,9 +77283,9 @@
     {
       "id": "aa-chavan",
       "name": "AA Chavan",
-      "fullName": "AA Chavan",
+      "fullName": "Ankeet Chavan",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ankeet_Chavan",
       "stats": {
         "matches": 13,
         "innings": 3,
@@ -77420,9 +77403,9 @@
     {
       "id": "aa-kazi",
       "name": "AA Kazi",
-      "fullName": "AA Kazi",
+      "fullName": "Abrar Kazi",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Abrar_Kazi",
       "stats": {
         "matches": 1,
         "innings": 0,
@@ -77531,9 +77514,9 @@
     {
       "id": "aa-noffke",
       "name": "AA Noffke",
-      "fullName": "AA Noffke",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Ashley Noffke",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ashley_Noffke_2010.jpg/330px-Ashley_Noffke_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ashley_Noffke",
       "stats": {
         "matches": 1,
         "innings": 1,
@@ -77660,9 +77643,9 @@
     {
       "id": "ab-barath",
       "name": "AB Barath",
-      "fullName": "AB Barath",
+      "fullName": "Adrian Barath",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Adrian_Barath",
       "stats": {
         "matches": 3,
         "innings": 3,
@@ -79456,9 +79439,9 @@
     {
       "id": "al-menaria",
       "name": "AL Menaria",
-      "fullName": "AL Menaria",
+      "fullName": "Ashok Menaria",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ashok_Menaria",
       "stats": {
         "matches": 29,
         "innings": 23,
@@ -79876,9 +79859,9 @@
     {
       "id": "am-salvi",
       "name": "AM Salvi",
-      "fullName": "AM Salvi",
+      "fullName": "Aavishkar Salvi",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Aavishkar_Salvi",
       "stats": {
         "matches": 7,
         "innings": 0,
@@ -79927,7 +79910,7 @@
     {
       "id": "an-ahmed",
       "name": "AN Ahmed",
-      "fullName": "Abu Nechim Ahmed",
+      "fullName": "Abu Nechim",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Abu_Nechim.jpg/330px-Abu_Nechim.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wikiUrl": "https://en.wikipedia.org/wiki/Abu_Nechim",
       "stats": {
@@ -80014,9 +79997,9 @@
     {
       "id": "an-ghosh",
       "name": "AN Ghosh",
-      "fullName": "AN Ghosh",
+      "fullName": "Arindam Ghosh",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Arindam_Ghosh_(cricketer)",
       "stats": {
         "matches": 2,
         "innings": 2,
@@ -80056,9 +80039,9 @@
     {
       "id": "ap-dole",
       "name": "AP Dole",
-      "fullName": "AP Dole",
+      "fullName": "Aditya Dole",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Aditya_Dole",
       "stats": {
         "matches": 3,
         "innings": 2,
@@ -80098,9 +80081,9 @@
     {
       "id": "ap-majumdar",
       "name": "AP Majumdar",
-      "fullName": "AP Majumdar",
+      "fullName": "Anustup Majumdar",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Anustup_Majumdar",
       "stats": {
         "matches": 4,
         "innings": 4,
@@ -80634,9 +80617,9 @@
     {
       "id": "as-raut",
       "name": "AS Raut",
-      "fullName": "AS Raut",
+      "fullName": "Abhishek Raut",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Abhishek_Raut",
       "stats": {
         "matches": 22,
         "innings": 16,
@@ -80817,9 +80800,9 @@
     {
       "id": "as-yadav",
       "name": "AS Yadav",
-      "fullName": "AS Yadav",
+      "fullName": "Arjun Yadav",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Arjun_Yadav",
       "stats": {
         "matches": 8,
         "innings": 6,
@@ -81116,9 +81099,9 @@
     {
       "id": "auk-pathan",
       "name": "AUK Pathan",
-      "fullName": "AUK Pathan",
+      "fullName": "Asad Pathan",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Asad_Pathan",
       "stats": {
         "matches": 8,
         "innings": 7,
@@ -81707,7 +81690,7 @@
     {
       "id": "abishek-porel",
       "name": "Abishek Porel",
-      "fullName": "Abhishek Porel",
+      "fullName": "Abishek Porel",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/Abishek_Porel",
       "stats": {
@@ -82114,7 +82097,7 @@
       "name": "Akash Singh",
       "fullName": "Akash Singh",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Akash_Singh_(cricketer%2C_born_2002)",
       "stats": {
         "matches": 12,
         "innings": 0,
@@ -82469,7 +82452,7 @@
     {
       "id": "aman-hakim-khan",
       "name": "Aman Hakim Khan",
-      "fullName": "Aman Khan",
+      "fullName": "Aman Hakim Khan",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/Aman_Hakim_Khan",
       "stats": {
@@ -83973,7 +83956,7 @@
       "id": "aryaman-birla",
       "name": "Aryaman Birla",
       "fullName": "Aryaman Birla",
-      "imageUrl": null,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aryaman%20Birla.jpg?width=330",
       "wikiUrl": null,
       "stats": {
         "matches": 0,
@@ -84914,9 +84897,9 @@
     {
       "id": "b-akhil",
       "name": "B Akhil",
-      "fullName": "B Akhil",
+      "fullName": "Balachandra Akhil",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Balachandra_Akhil",
       "stats": {
         "matches": 15,
         "innings": 11,
@@ -84983,9 +84966,9 @@
     {
       "id": "b-chipli",
       "name": "B Chipli",
-      "fullName": "B Chipli",
+      "fullName": "Bharat Chipli",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Bharat_Chipli",
       "stats": {
         "matches": 23,
         "innings": 21,
@@ -85052,9 +85035,9 @@
     {
       "id": "b-geeves",
       "name": "B Geeves",
-      "fullName": "B Geeves",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Brett Geeves",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Brett_Geeves.jpg/330px-Brett_Geeves.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Brett_Geeves",
       "stats": {
         "matches": 2,
         "innings": 0,
@@ -85694,9 +85677,9 @@
     {
       "id": "b-sumanth",
       "name": "B Sumanth",
-      "fullName": "B Sumanth",
+      "fullName": "Bodapati Sumanth",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/List_of_Andhra_Pradesh_cricketers",
       "stats": {
         "matches": 5,
         "innings": 4,
@@ -85736,9 +85719,9 @@
     {
       "id": "ba-bhatt",
       "name": "BA Bhatt",
-      "fullName": "BA Bhatt",
+      "fullName": "Bhargav Bhatt",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Bhargav_Bhatt_(cricketer)",
       "stats": {
         "matches": 17,
         "innings": 2,
@@ -86093,9 +86076,9 @@
     {
       "id": "bb-samantray",
       "name": "BB Samantray",
-      "fullName": "BB Samantray",
+      "fullName": "Biplab Samantray",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Biplab_Samantray",
       "stats": {
         "matches": 9,
         "innings": 8,
@@ -86585,9 +86568,9 @@
     {
       "id": "bj-rohrer",
       "name": "BJ Rohrer",
-      "fullName": "BJ Rohrer",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Ben Rohrer",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ben_Rohrer.jpg/330px-Ben_Rohrer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ben_Rohrer",
       "stats": {
         "matches": 8,
         "innings": 8,
@@ -87845,9 +87828,9 @@
     {
       "id": "c-ganapathy",
       "name": "C Ganapathy",
-      "fullName": "C Ganapathy",
+      "fullName": "Chandrasekar Ganapathy",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Chandrasekar_Ganapathy",
       "stats": {
         "matches": 1,
         "innings": 0,
@@ -87956,9 +87939,9 @@
     {
       "id": "c-madan",
       "name": "C Madan",
-      "fullName": "C Madan",
+      "fullName": "Chandan Madan",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Chandan_Madan",
       "stats": {
         "matches": 1,
         "innings": 1,
@@ -88067,9 +88050,9 @@
     {
       "id": "c-nanda",
       "name": "C Nanda",
-      "fullName": "C Nanda",
+      "fullName": "Chetanya Nanda",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Chetanya_Nanda",
       "stats": {
         "matches": 3,
         "innings": 1,
@@ -89119,9 +89102,9 @@
     {
       "id": "ck-kapugedera",
       "name": "CK Kapugedera",
-      "fullName": "CK Kapugedera",
+      "fullName": "Chamara Kapugedera",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Chamara_Kapugedera",
       "stats": {
         "matches": 5,
         "innings": 3,
@@ -89299,7 +89282,7 @@
     {
       "id": "cm-gautam",
       "name": "CM Gautam",
-      "fullName": "CM Gautam",
+      "fullName": "C. M. Gautam",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/C._M._Gautam",
       "stats": {
@@ -90301,9 +90284,9 @@
     {
       "id": "d-kalyankrishna",
       "name": "D Kalyankrishna",
-      "fullName": "D Kalyankrishna",
+      "fullName": "Doddapaneni Kalyankrishna",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Doddapaneni_Kalyankrishna",
       "stats": {
         "matches": 3,
         "innings": 1,
@@ -90713,8 +90696,8 @@
       "id": "da-miller",
       "name": "DA Miller",
       "fullName": "David Miller",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/330px-David_Miller_2025_interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/David_Miller_(South_African_cricketer)",
       "stats": {
         "matches": 152,
         "innings": 143,
@@ -91246,9 +91229,9 @@
     {
       "id": "db-ravi-teja",
       "name": "DB Ravi Teja",
-      "fullName": "DB Ravi Teja",
+      "fullName": "Dwaraka Ravi Teja",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Dwaraka_Ravi_Teja",
       "stats": {
         "matches": 32,
         "innings": 25,
@@ -92095,7 +92078,7 @@
       "name": "DJ Mitchell",
       "fullName": "Daryl Mitchell",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Daryl_Mitchell_(New_Zealand_cricketer)",
       "stats": {
         "matches": 15,
         "innings": 15,
@@ -92144,9 +92127,9 @@
     {
       "id": "dj-muthuswami",
       "name": "DJ Muthuswami",
-      "fullName": "DJ Muthuswami",
+      "fullName": "Domnic Joseph",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Domnic_Joseph",
       "stats": {
         "matches": 6,
         "innings": 1,
@@ -92172,9 +92155,9 @@
           "teamId": "dd",
           "teamName": "Delhi Daredevils",
           "movement": "auction",
-          "priceInLakh": null,
-          "priceLabel": null,
-          "source": "inferred-from-rosters"
+          "priceInLakh": 75.0,
+          "priceLabel": "75 lakh",
+          "source": "https://en.wikipedia.org/wiki/List_of_2015_Indian_Premier_League_personnel_changes"
         }
       ],
       "achievements": [],
@@ -92186,9 +92169,9 @@
     {
       "id": "dj-thornely",
       "name": "DJ Thornely",
-      "fullName": "DJ Thornely",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Dominic Thornely",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dominic_Thornley.jpg/330px-Dominic_Thornley.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Dominic_Thornely",
       "stats": {
         "matches": 6,
         "innings": 4,
@@ -92306,7 +92289,7 @@
     {
       "id": "djg-sammy",
       "name": "DJG Sammy",
-      "fullName": "Darren Sammy",
+      "fullName": "Daren Sammy",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/DARREN_SAMMY.jpg/330px-DARREN_SAMMY.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wikiUrl": "https://en.wikipedia.org/wiki/Daren_Sammy",
       "stats": {
@@ -92687,9 +92670,9 @@
     {
       "id": "dnt-zoysa",
       "name": "DNT Zoysa",
-      "fullName": "DNT Zoysa",
+      "fullName": "Nuwan Zoysa",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Nuwan_Zoysa",
       "stats": {
         "matches": 3,
         "innings": 2,
@@ -92867,9 +92850,9 @@
     {
       "id": "dp-vijaykumar",
       "name": "DP Vijaykumar",
-      "fullName": "DP Vijaykumar",
+      "fullName": "Paidikalva Vijaykumar",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Paidikalva_Vijaykumar",
       "stats": {
         "matches": 9,
         "innings": 1,
@@ -93431,9 +93414,9 @@
     {
       "id": "ds-lehmann",
       "name": "DS Lehmann",
-      "fullName": "DS Lehmann",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Darren Lehmann",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/DARREN_LEHMANN_%2811704808373%29_%28cropped%29.jpg/330px-DARREN_LEHMANN_%2811704808373%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Darren_Lehmann",
       "stats": {
         "matches": 2,
         "innings": 2,
@@ -93533,7 +93516,7 @@
     {
       "id": "dt-christian",
       "name": "DT Christian",
-      "fullName": "Daniel Christian",
+      "fullName": "Dan Christian",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Daniel_Christian.jpg/330px-Daniel_Christian.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wikiUrl": "https://en.wikipedia.org/wiki/Dan_Christian",
       "stats": {
@@ -93620,9 +93603,9 @@
     {
       "id": "dt-patil",
       "name": "DT Patil",
-      "fullName": "DT Patil",
+      "fullName": "Devraj Patil",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Devraj_Patil",
       "stats": {
         "matches": 2,
         "innings": 2,
@@ -94266,48 +94249,6 @@
           "priceInLakh": 110.0,
           "priceLabel": "110 lakh",
           "source": "https://en.wikipedia.org/wiki/List_of_2022_Indian_Premier_League_personnel_changes"
-        }
-      ],
-      "achievements": [],
-      "caps": {
-        "orange": 0,
-        "purple": 0
-      }
-    },
-    {
-      "id": "domnic-joseph",
-      "name": "Domnic Joseph",
-      "fullName": "Domnic Joseph",
-      "imageUrl": null,
-      "wikiUrl": "https://en.wikipedia.org/wiki/Domnic_Joseph",
-      "stats": {
-        "matches": 0,
-        "innings": 0,
-        "runs": 0,
-        "balls": 0,
-        "fours": 0,
-        "sixes": 0,
-        "outs": 0,
-        "battingAverage": null,
-        "strikeRate": null,
-        "wickets": 0,
-        "bowlingBalls": 0,
-        "bowlingRuns": 0,
-        "economy": null,
-        "bowlingStrikeRate": null,
-        "catches": 0,
-        "stumpings": 0,
-        "runOuts": 0
-      },
-      "timeline": [
-        {
-          "year": 2015,
-          "teamId": "dd",
-          "teamName": "Delhi Daredevils",
-          "movement": "auction",
-          "priceInLakh": 75.0,
-          "priceLabel": "75 lakh",
-          "source": "https://en.wikipedia.org/wiki/List_of_2015_Indian_Premier_League_personnel_changes"
         }
       ],
       "achievements": [],
@@ -95059,9 +95000,9 @@
     {
       "id": "fy-fazal",
       "name": "FY Fazal",
-      "fullName": "FY Fazal",
+      "fullName": "Faiz Fazal",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Faiz_Fazal",
       "stats": {
         "matches": 12,
         "innings": 11,
@@ -95574,9 +95515,9 @@
     {
       "id": "gd-mcgrath",
       "name": "GD McGrath",
-      "fullName": "GD McGrath",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Glenn McGrath",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Glenn_McGrath_Portrait%2C_2011%2C_jjron.jpg/330px-Glenn_McGrath_Portrait%2C_2011%2C_jjron.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Glenn_McGrath",
       "stats": {
         "matches": 14,
         "innings": 2,
@@ -95857,8 +95798,8 @@
       "id": "gj-bailey",
       "name": "GJ Bailey",
       "fullName": "George Bailey",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/GEORGE_BAILEY_%2811704709453%29.jpg/330px-GEORGE_BAILEY_%2811704709453%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/George_Bailey_(cricketer%2C_born_1982)",
       "stats": {
         "matches": 40,
         "innings": 36,
@@ -96179,7 +96120,7 @@
       "name": "Gagandeep Singh",
       "fullName": "Gagandeep Singh",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Gagandeep_Singh_(cricketer%2C_born_1981)",
       "stats": {
         "matches": 4,
         "innings": 0,
@@ -96657,9 +96598,9 @@
     {
       "id": "h-das",
       "name": "H Das",
-      "fullName": "H Das",
+      "fullName": "Halhadar Das",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Halhadar_Das",
       "stats": {
         "matches": 1,
         "innings": 1,
@@ -97763,9 +97704,9 @@
     {
       "id": "harmeet-singh",
       "name": "Harmeet Singh",
-      "fullName": "Harmeet Singh",
+      "fullName": "Harmeet Singh Bansal",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Harmeet_Singh_Bansal",
       "stats": {
         "matches": 27,
         "innings": 4,
@@ -97843,7 +97784,7 @@
       "name": "Harmeet Singh (Rajasthan Royals)",
       "fullName": "Harmeet Singh (Rajasthan Royals)",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Harmeet_Singh_(American_cricketer)",
       "stats": {
         "matches": 1,
         "innings": 0,
@@ -98393,9 +98334,9 @@
     {
       "id": "i-malhotra",
       "name": "I Malhotra",
-      "fullName": "I Malhotra",
+      "fullName": "Ishan Malhotra",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ishan_Malhotra",
       "stats": {
         "matches": 1,
         "innings": 1,
@@ -99178,7 +99119,7 @@
     {
       "id": "iqbal-abdulla",
       "name": "Iqbal Abdulla",
-      "fullName": "Iqbal Abdullah",
+      "fullName": "Iqbal Abdulla",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/Iqbal_Abdulla",
       "stats": {
@@ -99433,9 +99374,9 @@
     {
       "id": "j-arunkumar",
       "name": "J Arunkumar",
-      "fullName": "J Arunkumar",
+      "fullName": "J. Arunkumar",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/J._Arunkumar",
       "stats": {
         "matches": 3,
         "innings": 3,
@@ -99802,9 +99743,9 @@
     {
       "id": "j-syed-mohammad",
       "name": "J Syed Mohammad",
-      "fullName": "J Syed Mohammad",
+      "fullName": "Syed Mohammed",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Syed_Mohammed",
       "stats": {
         "matches": 11,
         "innings": 5,
@@ -102171,9 +102112,9 @@
     {
       "id": "jp-duminy",
       "name": "JP Duminy",
-      "fullName": "Jean-Paul Duminy",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "JP Duminy",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/JP_Duminy",
       "stats": {
         "matches": 83,
         "innings": 75,
@@ -102914,7 +102855,7 @@
       "name": "Jaskaran Singh",
       "fullName": "Jaskaran Singh",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Jaskaran_Singh_(Canada_cricketer)",
       "stats": {
         "matches": 8,
         "innings": 4,
@@ -103362,9 +103303,9 @@
     {
       "id": "k-goel",
       "name": "K Goel",
-      "fullName": "K Goel",
+      "fullName": "Karan Goel",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Karan_Goel",
       "stats": {
         "matches": 22,
         "innings": 16,
@@ -103527,9 +103468,9 @@
     {
       "id": "k-kartikeya",
       "name": "K Kartikeya",
-      "fullName": "Kumar Kartikeya Singh",
+      "fullName": "Kumar Kartikeya",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kumar_Kartikeya",
       "stats": {
         "matches": 16,
         "innings": 4,
@@ -103875,9 +103816,9 @@
     {
       "id": "k-upadhyay",
       "name": "K Upadhyay",
-      "fullName": "K Upadhyay",
+      "fullName": "Krishnakant Upadhyay",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Krishnakant_Upadhyay",
       "stats": {
         "matches": 3,
         "innings": 2,
@@ -104321,9 +104262,9 @@
     {
       "id": "kb-arun-karthik",
       "name": "KB Arun Karthik",
-      "fullName": "KB Arun Karthik",
+      "fullName": "Arun Karthik",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Arun_Karthik",
       "stats": {
         "matches": 17,
         "innings": 8,
@@ -104764,9 +104705,9 @@
     {
       "id": "kh-devdhar",
       "name": "KH Devdhar",
-      "fullName": "KH Devdhar",
+      "fullName": "Kedar Devdhar",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kedar_Devdhar",
       "stats": {
         "matches": 1,
         "innings": 0,
@@ -105994,7 +105935,7 @@
     {
       "id": "kp-appanna",
       "name": "KP Appanna",
-      "fullName": "KP Appanna",
+      "fullName": "K. P. Appanna",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/K._P._Appanna",
       "stats": {
@@ -106428,7 +106369,7 @@
       "name": "KS Sharma",
       "fullName": "Karan Sharma",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Karan_Sharma_(cricketer%2C_born_1998)",
       "stats": {
         "matches": 3,
         "innings": 3,
@@ -107994,9 +107935,9 @@
     {
       "id": "l-ablish",
       "name": "L Ablish",
-      "fullName": "L Ablish",
+      "fullName": "Love Ablish",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Love_Ablish",
       "stats": {
         "matches": 3,
         "innings": 1,
@@ -108264,9 +108205,9 @@
     {
       "id": "l-ronchi",
       "name": "L Ronchi",
-      "fullName": "L Ronchi",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Luke Ronchi",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Luke_Ronchi_2010.jpg/330px-Luke_Ronchi_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Luke_Ronchi",
       "stats": {
         "matches": 5,
         "innings": 5,
@@ -108744,7 +108685,7 @@
     {
       "id": "li-meriwala",
       "name": "LI Meriwala",
-      "fullName": "Lukman Hussain Meriwala",
+      "fullName": "Lukman Meriwala",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/Lukman_Meriwala",
       "stats": {
@@ -108906,9 +108847,9 @@
     {
       "id": "lpc-silva",
       "name": "LPC Silva",
-      "fullName": "LPC Silva",
+      "fullName": "Chamara Silva",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Chamara_Silva",
       "stats": {
         "matches": 3,
         "innings": 3,
@@ -108950,7 +108891,7 @@
       "name": "LR Shukla",
       "fullName": "Laxmi Ratan Shukla",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Laxmi_Ratan_Shukla",
       "stats": {
         "matches": 47,
         "innings": 33,
@@ -109247,7 +109188,7 @@
       "name": "Lalit Yadav",
       "fullName": "Lalit Yadav",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Lalit_Yadav_(Delhi_cricketer)",
       "stats": {
         "matches": 27,
         "innings": 21,
@@ -110240,7 +110181,7 @@
     {
       "id": "m-ntini",
       "name": "M Ntini",
-      "fullName": "M Ntini",
+      "fullName": "Makhaya Ntini",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Makhaya_Ntini_4.jpg/330px-Makhaya_Ntini_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wikiUrl": "https://en.wikipedia.org/wiki/Makhaya_Ntini",
       "stats": {
@@ -110497,9 +110438,9 @@
     {
       "id": "m-rawat",
       "name": "M Rawat",
-      "fullName": "M Rawat",
+      "fullName": "Mahesh Rawat",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Mahesh_Rawat",
       "stats": {
         "matches": 18,
         "innings": 11,
@@ -111784,7 +111725,7 @@
     {
       "id": "mc-juneja",
       "name": "MC Juneja",
-      "fullName": "Manprit Juneja",
+      "fullName": "Manpreet Juneja",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/Manpreet_Juneja",
       "stats": {
@@ -111886,9 +111827,9 @@
     {
       "id": "md-mishra",
       "name": "MD Mishra",
-      "fullName": "MD Mishra",
+      "fullName": "Mohnish Mishra",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Mohnish_Mishra",
       "stats": {
         "matches": 18,
         "innings": 17,
@@ -112158,9 +112099,9 @@
     {
       "id": "mf-maharoof",
       "name": "MF Maharoof",
-      "fullName": "MF Maharoof",
+      "fullName": "Farveez Maharoof",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Farveez_Maharoof",
       "stats": {
         "matches": 20,
         "innings": 14,
@@ -112356,9 +112297,9 @@
     {
       "id": "mg-neser",
       "name": "MG Neser",
-      "fullName": "MG Neser",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Michael Neser",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/20251224_Michael_Neser_01.jpg/330px-20251224_Michael_Neser_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Michael_Neser",
       "stats": {
         "matches": 1,
         "innings": 0,
@@ -113423,7 +113364,7 @@
     {
       "id": "ml-hayden",
       "name": "ML Hayden",
-      "fullName": "ML Hayden",
+      "fullName": "Matthew Hayden",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Matthew_Hayden_Image.jpg/330px-Matthew_Hayden_Image.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wikiUrl": "https://en.wikipedia.org/wiki/Matthew_Hayden",
       "stats": {
@@ -113886,9 +113827,9 @@
     {
       "id": "mn-van-wyk",
       "name": "MN van Wyk",
-      "fullName": "MN van Wyk",
+      "fullName": "Morné van Wyk",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Morn%C3%A9_van_Wyk",
       "stats": {
         "matches": 5,
         "innings": 5,
@@ -116636,7 +116577,7 @@
     {
       "id": "monu-kumar",
       "name": "Monu Kumar",
-      "fullName": "Monu Singh",
+      "fullName": "Monu Kumar",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/Monu_Kumar",
       "stats": {
@@ -117551,9 +117492,9 @@
     {
       "id": "n-saini",
       "name": "N Saini",
-      "fullName": "N Saini",
+      "fullName": "Nitin Saini",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Nitin_Saini",
       "stats": {
         "matches": 10,
         "innings": 10,
@@ -117878,9 +117819,9 @@
     {
       "id": "nd-doshi",
       "name": "ND Doshi",
-      "fullName": "ND Doshi",
+      "fullName": "Nayan Doshi",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Nayan_Doshi",
       "stats": {
         "matches": 4,
         "innings": 1,
@@ -118022,9 +117963,9 @@
     {
       "id": "nk-patel",
       "name": "NK Patel",
-      "fullName": "NK Patel",
+      "fullName": "Niraj Patel",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Niraj_Patel",
       "stats": {
         "matches": 9,
         "innings": 6,
@@ -119573,9 +119514,9 @@
     {
       "id": "p-amarnath",
       "name": "P Amarnath",
-      "fullName": "P Amarnath",
+      "fullName": "Palani Amarnath",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Palani_Amarnath",
       "stats": {
         "matches": 6,
         "innings": 0,
@@ -119726,9 +119667,9 @@
     {
       "id": "p-dharmani",
       "name": "P Dharmani",
-      "fullName": "P Dharmani",
+      "fullName": "Pankaj Dharmani",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Pankaj_Dharmani",
       "stats": {
         "matches": 1,
         "innings": 0,
@@ -120240,7 +120181,7 @@
       "id": "p-parameswaran",
       "name": "P Parameswaran",
       "fullName": "Prasanth Parameswaran",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/6/64/Parameswaran_Prasanth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/Prasanth_Parameswaran",
       "stats": {
         "matches": 8,
@@ -120785,9 +120726,9 @@
     {
       "id": "pa-reddy",
       "name": "PA Reddy",
-      "fullName": "PA Reddy",
+      "fullName": "Akshath Reddy",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Akshath_Reddy",
       "stats": {
         "matches": 12,
         "innings": 10,
@@ -120887,9 +120828,9 @@
     {
       "id": "pc-valthaty",
       "name": "PC Valthaty",
-      "fullName": "PC Valthaty",
+      "fullName": "Paul Valthaty",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Paul_Valthaty",
       "stats": {
         "matches": 23,
         "innings": 23,
@@ -121547,7 +121488,7 @@
     {
       "id": "pm-sarvesh-kumar",
       "name": "PM Sarvesh Kumar",
-      "fullName": "PM Sarvesh Kumar",
+      "fullName": "Sarvesh Kumar",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/Sarvesh_Kumar",
       "stats": {
@@ -122110,9 +122051,9 @@
     {
       "id": "pr-shah",
       "name": "PR Shah",
-      "fullName": "PR Shah",
+      "fullName": "Pinal Shah",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Pinal_Shah",
       "stats": {
         "matches": 16,
         "innings": 9,
@@ -122446,9 +122387,9 @@
     {
       "id": "pvsn-raju",
       "name": "PVSN Raju",
-      "fullName": "PVSN Raju",
+      "fullName": "Satyanarayana Raju",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Satyanarayana_Raju_(cricketer)",
       "stats": {
         "matches": 2,
         "innings": 1,
@@ -123868,9 +123809,9 @@
     {
       "id": "r-bishnoi",
       "name": "R Bishnoi",
-      "fullName": "R Bishnoi",
+      "fullName": "Rajesh Bishnoi",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rajesh_Bishnoi",
       "stats": {
         "matches": 3,
         "innings": 3,
@@ -124273,9 +124214,9 @@
     {
       "id": "r-ninan",
       "name": "R Ninan",
-      "fullName": "R Ninan",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Ryan Ninan",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ryan_Ninan.jpg/330px-Ryan_Ninan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ryan_Ninan",
       "stats": {
         "matches": 2,
         "innings": 1,
@@ -124645,7 +124586,7 @@
     {
       "id": "r-sai-kishore",
       "name": "R Sai Kishore",
-      "fullName": "R Sai Kishore",
+      "fullName": "Sai Kishore",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/4_15_Sai_Kishore.jpg/330px-4_15_Sai_Kishore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wikiUrl": "https://en.wikipedia.org/wiki/Sai_Kishore",
       "stats": {
@@ -124750,7 +124691,7 @@
     {
       "id": "r-sanjay-yadav",
       "name": "R Sanjay Yadav",
-      "fullName": "R. Sanjay Yadav",
+      "fullName": "Sanjay Yadav",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/Sanjay_Yadav_(cricketer)",
       "stats": {
@@ -124890,7 +124831,7 @@
       "name": "R Sharma",
       "fullName": "Rahul Sharma",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rahul_Sharma_(cricketer%2C_born_1986)",
       "stats": {
         "matches": 44,
         "innings": 19,
@@ -126831,7 +126772,7 @@
     {
       "id": "rj-quiney",
       "name": "RJ Quiney",
-      "fullName": "Robert Quiney",
+      "fullName": "Rob Quiney",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Rob_Quiney.jpg/330px-Rob_Quiney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wikiUrl": "https://en.wikipedia.org/wiki/Rob_Quiney",
       "stats": {
@@ -127469,9 +127410,9 @@
     {
       "id": "rr-bhatkal",
       "name": "RR Bhatkal",
-      "fullName": "RR Bhatkal",
+      "fullName": "Raju Bhatkal",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Raju_Bhatkal",
       "stats": {
         "matches": 1,
         "innings": 1,
@@ -127511,9 +127452,9 @@
     {
       "id": "rr-bose",
       "name": "RR Bose",
-      "fullName": "RR Bose",
+      "fullName": "Ranadeb Bose",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ranadeb_Bose",
       "stats": {
         "matches": 1,
         "innings": 0,
@@ -127772,9 +127713,9 @@
     {
       "id": "rr-raje",
       "name": "RR Raje",
-      "fullName": "RR Raje",
+      "fullName": "Rohan Raje",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rohan_Raje",
       "stats": {
         "matches": 10,
         "innings": 5,
@@ -127901,7 +127842,7 @@
     {
       "id": "rr-sarwan",
       "name": "RR Sarwan",
-      "fullName": "RR Sarwan",
+      "fullName": "Ramnaresh Sarwan",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ramnaresh_Sarwan.jpg/330px-Ramnaresh_Sarwan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wikiUrl": "https://en.wikipedia.org/wiki/Ramnaresh_Sarwan",
       "stats": {
@@ -128045,9 +127986,9 @@
     {
       "id": "rs-gavaskar",
       "name": "RS Gavaskar",
-      "fullName": "RS Gavaskar",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Rohan Gavaskar",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Rohan_Gavaskar.jpg/330px-Rohan_Gavaskar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rohan_Gavaskar",
       "stats": {
         "matches": 2,
         "innings": 1,
@@ -128216,9 +128157,9 @@
     {
       "id": "rs-sodhi",
       "name": "RS Sodhi",
-      "fullName": "RS Sodhi",
+      "fullName": "Reetinder Singh Sodhi",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Reetinder_Singh_Sodhi",
       "stats": {
         "matches": 3,
         "innings": 1,
@@ -128429,9 +128370,9 @@
     {
       "id": "rv-pawar",
       "name": "RV Pawar",
-      "fullName": "RV Pawar",
+      "fullName": "Rajesh Pawar",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rajesh_Pawar",
       "stats": {
         "matches": 1,
         "innings": 0,
@@ -129719,7 +129660,7 @@
     {
       "id": "s-anirudha",
       "name": "S Anirudha",
-      "fullName": "Srikkanth Anirudha",
+      "fullName": "Anirudha Srikkanth",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/Anirudha_Srikkanth",
       "stats": {
@@ -130100,7 +130041,7 @@
     {
       "id": "s-chanderpaul",
       "name": "S Chanderpaul",
-      "fullName": "S Chanderpaul",
+      "fullName": "Shivnarine Chanderpaul",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Shivnarine_Chanderpaul.jpg/330px-Shivnarine_Chanderpaul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wikiUrl": "https://en.wikipedia.org/wiki/Shivnarine_Chanderpaul",
       "stats": {
@@ -131492,7 +131433,7 @@
     {
       "id": "s-sreesanth",
       "name": "S Sreesanth",
-      "fullName": "Sreesanth",
+      "fullName": "S. Sreesanth",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Sreesanth_1.jpg/330px-Sreesanth_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wikiUrl": "https://en.wikipedia.org/wiki/S._Sreesanth",
       "stats": {
@@ -131579,9 +131520,9 @@
     {
       "id": "s-sriram",
       "name": "S Sriram",
-      "fullName": "S Sriram",
+      "fullName": "Sridharan Sriram",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sridharan_Sriram",
       "stats": {
         "matches": 2,
         "innings": 2,
@@ -131699,9 +131640,9 @@
     {
       "id": "s-vidyut",
       "name": "S Vidyut",
-      "fullName": "S Vidyut",
+      "fullName": "Vidyut Sivaramakrishnan",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Vidyut_Sivaramakrishnan",
       "stats": {
         "matches": 9,
         "innings": 8,
@@ -131792,9 +131733,9 @@
     {
       "id": "sa-asnodkar",
       "name": "SA Asnodkar",
-      "fullName": "SA Asnodkar",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Swapnil Asnodkar",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg/330px-Swapnil_asnodkar_With_Rashid_Zirak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Swapnil_Asnodkar",
       "stats": {
         "matches": 20,
         "innings": 19,
@@ -132034,9 +131975,9 @@
     {
       "id": "sb-bangar",
       "name": "SB Bangar",
-      "fullName": "SB Bangar",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Sanjay Bangar",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Sanjay_Bangar_%28Indian_Cricket_team_training_SCG_2015%29.jpg/330px-Sanjay_Bangar_%28Indian_Cricket_team_training_SCG_2015%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sanjay_Bangar",
       "stats": {
         "matches": 12,
         "innings": 7,
@@ -132250,9 +132191,9 @@
     {
       "id": "sb-joshi",
       "name": "SB Joshi",
-      "fullName": "SB Joshi",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Sunil Joshi",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sunil_Joshi_in_2013.jpg/330px-Sunil_Joshi_in_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sunil_Joshi",
       "stats": {
         "matches": 4,
         "innings": 2,
@@ -132352,9 +132293,9 @@
     {
       "id": "sb-wagh",
       "name": "SB Wagh",
-      "fullName": "SB Wagh",
+      "fullName": "Shrikant Wagh",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Shrikant_Wagh",
       "stats": {
         "matches": 8,
         "innings": 2,
@@ -132532,9 +132473,9 @@
     {
       "id": "sd-chitnis",
       "name": "SD Chitnis",
-      "fullName": "SD Chitnis",
+      "fullName": "Siddharth Chitnis",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Siddharth_Chitnis",
       "stats": {
         "matches": 11,
         "innings": 8,
@@ -133098,9 +133039,9 @@
     {
       "id": "sj-srivastava",
       "name": "SJ Srivastava",
-      "fullName": "SJ Srivastava",
+      "fullName": "Shalabh Srivastava",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Shalabh_Srivastava",
       "stats": {
         "matches": 14,
         "innings": 4,
@@ -133377,9 +133318,9 @@
     {
       "id": "sk-trivedi",
       "name": "SK Trivedi",
-      "fullName": "Sagar Trivedi",
+      "fullName": "Siddharth Trivedi",
       "imageUrl": null,
-      "wikiUrl": "https://en.wikipedia.org/wiki/Sagar_Trivedi",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Siddharth_Trivedi",
       "stats": {
         "matches": 76,
         "innings": 14,
@@ -133453,15 +133394,6 @@
           "priceInLakh": null,
           "priceLabel": null,
           "source": "inferred-from-rosters"
-        },
-        {
-          "year": 2015,
-          "teamId": "rr",
-          "teamName": "Rajasthan Royals",
-          "movement": "auction",
-          "priceInLakh": 10.0,
-          "priceLabel": "10 lakh",
-          "source": "https://en.wikipedia.org/wiki/List_of_2015_Indian_Premier_League_personnel_changes"
         }
       ],
       "achievements": [],
@@ -133543,8 +133475,8 @@
       "id": "sl-malinga",
       "name": "SL Malinga",
       "fullName": "Lasith Malinga",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Lasith_Malinga",
       "stats": {
         "matches": 122,
         "innings": 20,
@@ -133863,9 +133795,9 @@
     {
       "id": "sm-katich",
       "name": "SM Katich",
-      "fullName": "SM Katich",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Simon Katich",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Katich2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Simon_Katich",
       "stats": {
         "matches": 11,
         "innings": 11,
@@ -133914,7 +133846,7 @@
     {
       "id": "sm-pollock",
       "name": "SM Pollock",
-      "fullName": "SM Pollock",
+      "fullName": "Shaun Pollock",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Shaun_Pollock.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "wikiUrl": "https://en.wikipedia.org/wiki/Shaun_Pollock",
       "stats": {
@@ -134385,7 +134317,7 @@
     {
       "id": "sp-fleming",
       "name": "SP Fleming",
-      "fullName": "SP Fleming",
+      "fullName": "Stephen Fleming",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Stephen_Fleming_ONZM_%28cropped%29.jpg/330px-Stephen_Fleming_ONZM_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wikiUrl": "https://en.wikipedia.org/wiki/Stephen_Fleming",
       "stats": {
@@ -134939,7 +134871,7 @@
       "name": "SR Dubey",
       "fullName": "Saurabh Dubey",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Saurabh_Dubey_(Maharashtra_cricketer)",
       "stats": {
         "matches": 4,
         "innings": 1,
@@ -135653,9 +135585,9 @@
     {
       "id": "ss-sarkar",
       "name": "SS Sarkar",
-      "fullName": "SS Sarkar",
+      "fullName": "Sourav Sarkar",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sourav_Sarkar",
       "stats": {
         "matches": 2,
         "innings": 0,
@@ -135695,9 +135627,9 @@
     {
       "id": "ss-shaikh",
       "name": "SS Shaikh",
-      "fullName": "SS Shaikh",
+      "fullName": "Shoaib Shaikh",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Shoaib_Shaikh",
       "stats": {
         "matches": 2,
         "innings": 1,
@@ -135929,7 +135861,7 @@
     {
       "id": "st-jayasuriya",
       "name": "ST Jayasuriya",
-      "fullName": "ST Jayasuriya",
+      "fullName": "Sanath Jayasuriya",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sanath_jayasuriya_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "wikiUrl": "https://en.wikipedia.org/wiki/Sanath_Jayasuriya",
       "stats": {
@@ -136650,6 +136582,48 @@
           "priceInLakh": 30.0,
           "priceLabel": "30 lakh",
           "source": "https://en.wikipedia.org/wiki/List_of_2025_Indian_Premier_League_personnel_changes"
+        }
+      ],
+      "achievements": [],
+      "caps": {
+        "orange": 0,
+        "purple": 0
+      }
+    },
+    {
+      "id": "sagar-trivedi",
+      "name": "Sagar Trivedi",
+      "fullName": "Sagar Trivedi",
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sagar_Trivedi",
+      "stats": {
+        "matches": 0,
+        "innings": 0,
+        "runs": 0,
+        "balls": 0,
+        "fours": 0,
+        "sixes": 0,
+        "outs": 0,
+        "battingAverage": null,
+        "strikeRate": null,
+        "wickets": 0,
+        "bowlingBalls": 0,
+        "bowlingRuns": 0,
+        "economy": null,
+        "bowlingStrikeRate": null,
+        "catches": 0,
+        "stumpings": 0,
+        "runOuts": 0
+      },
+      "timeline": [
+        {
+          "year": 2015,
+          "teamId": "rr",
+          "teamName": "Rajasthan Royals",
+          "movement": "auction",
+          "priceInLakh": 10.0,
+          "priceLabel": "10 lakh",
+          "source": "https://en.wikipedia.org/wiki/List_of_2015_Indian_Premier_League_personnel_changes"
         }
       ],
       "achievements": [],
@@ -139164,8 +139138,8 @@
       "id": "sumit-kumar",
       "name": "Sumit Kumar",
       "fullName": "Sumit Kumar",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sumit_kumar3.jpg/330px-Sumit_kumar3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Sumit_Kumar",
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sumit_Kumar_(Haryana_cricketer)",
       "stats": {
         "matches": 4,
         "innings": 3,
@@ -139811,9 +139785,9 @@
     {
       "id": "t-kohli",
       "name": "T Kohli",
-      "fullName": "T Kohli",
+      "fullName": "Taruwar Kohli",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Taruwar_Kohli",
       "stats": {
         "matches": 4,
         "innings": 3,
@@ -140183,9 +140157,9 @@
     {
       "id": "t-taibu",
       "name": "T Taibu",
-      "fullName": "T Taibu",
+      "fullName": "Tatenda Taibu",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Tatenda_Taibu",
       "stats": {
         "matches": 3,
         "innings": 3,
@@ -141164,9 +141138,9 @@
     {
       "id": "tm-srivastava",
       "name": "TM Srivastava",
-      "fullName": "TM Srivastava",
+      "fullName": "Tanmay Srivastava",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Tanmay_Srivastava",
       "stats": {
         "matches": 7,
         "innings": 3,
@@ -141821,9 +141795,9 @@
     {
       "id": "u-kaul",
       "name": "U Kaul",
-      "fullName": "U Kaul",
+      "fullName": "Uday Kaul",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Uday_Kaul",
       "stats": {
         "matches": 5,
         "innings": 1,
@@ -141863,9 +141837,9 @@
     {
       "id": "ua-birla",
       "name": "UA Birla",
-      "fullName": "UA Birla",
+      "fullName": "Udit Birla",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Udit_Birla",
       "stats": {
         "matches": 2,
         "innings": 1,
@@ -143717,7 +143691,7 @@
     {
       "id": "vrv-singh",
       "name": "VRV Singh",
-      "fullName": "VRV Singh",
+      "fullName": "V. R. V. Singh",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/V._R._V._Singh",
       "stats": {
@@ -143975,9 +143949,9 @@
     {
       "id": "vy-mahesh",
       "name": "VY Mahesh",
-      "fullName": "VY Mahesh",
+      "fullName": "Yo Mahesh",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Yo_Mahesh",
       "stats": {
         "matches": 17,
         "innings": 5,
@@ -144129,7 +144103,7 @@
       "id": "vicky-ostwal",
       "name": "Vicky Ostwal",
       "fullName": "Vicky Ostwal",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/India_national_under-19_cricket_team",
       "stats": {
         "matches": 0,
@@ -144734,9 +144708,9 @@
     {
       "id": "w-jaffer",
       "name": "W Jaffer",
-      "fullName": "W Jaffer",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Wasim Jaffer",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Waseem_Jaffer.jpg/330px-Waseem_Jaffer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Wasim_Jaffer",
       "stats": {
         "matches": 8,
         "innings": 8,
@@ -144827,9 +144801,9 @@
     {
       "id": "wa-mota",
       "name": "WA Mota",
-      "fullName": "WA Mota",
+      "fullName": "Wilkin Mota",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Wilkin_Mota",
       "stats": {
         "matches": 12,
         "innings": 8,
@@ -145234,7 +145208,7 @@
     {
       "id": "wpujc-vaas",
       "name": "WPUJC Vaas",
-      "fullName": "WPUJC Vaas",
+      "fullName": "Chaminda Vaas",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Chaminda_Vaas.jpg/330px-Chaminda_Vaas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wikiUrl": "https://en.wikipedia.org/wiki/Chaminda_Vaas",
       "stats": {
@@ -145468,9 +145442,9 @@
     {
       "id": "x-thalaivan-sargunam",
       "name": "X Thalaivan Sargunam",
-      "fullName": "X Thalaivan Sargunam",
-      "imageUrl": null,
-      "wikiUrl": null,
+      "fullName": "Thalaivan Sargunam",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Casual_look_of_Thalaivan_2014-02-10_00-07.jpg/330px-Casual_look_of_Thalaivan_2014-02-10_00-07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Thalaivan_Sargunam",
       "stats": {
         "matches": 1,
         "innings": 1,
@@ -145570,9 +145544,9 @@
     {
       "id": "y-gnaneswara-rao",
       "name": "Y Gnaneswara Rao",
-      "fullName": "Y Gnaneswara Rao",
+      "fullName": "Gnaneswara Rao",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Gnaneswara_Rao_(cricketer)",
       "stats": {
         "matches": 2,
         "innings": 1,
@@ -145612,9 +145586,9 @@
     {
       "id": "y-nagar",
       "name": "Y Nagar",
-      "fullName": "Y Nagar",
+      "fullName": "Yogesh Nagar",
       "imageUrl": null,
-      "wikiUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Yogesh_Nagar",
       "stats": {
         "matches": 26,
         "innings": 20,
@@ -145681,7 +145655,7 @@
     {
       "id": "y-prithvi-raj",
       "name": "Y Prithvi Raj",
-      "fullName": "Prithvi Raj Yarra",
+      "fullName": "Prithvi Raj",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/Prithvi_Raj_(cricketer)",
       "stats": {
@@ -145741,7 +145715,7 @@
     {
       "id": "y-venugopal-rao",
       "name": "Y Venugopal Rao",
-      "fullName": "Yalaka Venugopal Rao",
+      "fullName": "Venugopal Rao",
       "imageUrl": null,
       "wikiUrl": "https://en.wikipedia.org/wiki/Venugopal_Rao_(cricketer)",
       "stats": {

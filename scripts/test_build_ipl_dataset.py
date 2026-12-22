@@ -1,7 +1,7 @@
 import unittest
 from collections import Counter
 from bs4 import BeautifulSoup
-from build_ipl_dataset import drop_borrowed_pages, final_result, full_name, is_ipl_era_cricketer, pick_price, pick_team, player_names, resolve, season_team, table_kind, table_rows, tx_from_html
+from build_ipl_dataset import drop_borrowed_pages, final_result, full_name, is_free_photo, is_ipl_era_cricketer, pick_price, pick_team, player_names, resolve, season_team, table_kind, table_rows, tx_from_html
 
 LOOKUP = {
     'RG Sharma': {2025: {'Mumbai Indians'}, 2026: {'Mumbai Indians'}},
@@ -191,6 +191,10 @@ class FullNameTest(unittest.TestCase):
         self.assertEqual(full_name('V Kohli', Counter({'Virat Kohli': 9})), 'Virat Kohli')
         self.assertEqual(full_name('SK Warne', Counter()), 'SK Warne')
 
+    def test_the_identified_page_wins_over_squad_lists(self):
+        self.assertEqual(full_name('SK Trivedi', Counter({'Sagar Trivedi': 1}), 'Siddharth Trivedi'), 'Siddharth Trivedi')
+        self.assertEqual(full_name('A Singh', Counter(), 'Amit Singh (cricketer)'), 'Amit Singh')
+
 
 class PlayerPageTest(unittest.TestCase):
     def test_only_accepts_pages_about_ipl_era_cricketers(self):
@@ -199,11 +203,28 @@ class PlayerPageTest(unittest.TestCase):
         self.assertFalse(is_ipl_era_cricketer({'description': 'Topics referred to by the same term'}))
         self.assertFalse(is_ipl_era_cricketer({}))
 
+    def test_a_player_with_a_photo_but_no_page_is_kept(self):
+        known = {'Aryaman Birla': {'imageUrl': 'x'}, 'B': {}}
+        drop_borrowed_pages({'Aryaman Birla': 'Aryaman Birla', 'B': 'B'}, known, {})
+        self.assertEqual(known, {'Aryaman Birla': {'imageUrl': 'x'}, 'B': {}})
+
+    def test_flags_and_unfree_files_are_not_photos(self):
+        base = 'https://thumb.wikimedia.org/wikipedia/'
+        self.assertTrue(is_free_photo(base + 'commons/thumb/a/ab/Player.jpg/330px-Player.jpg'))
+        self.assertFalse(is_free_photo(base + 'en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png'))
+        self.assertFalse(is_free_photo(base + 'en/6/64/Player.jpg'))
+
     def test_a_redirect_does_not_lend_one_players_photo_to_another(self):
         page = {'wikiUrl': 'w/Karn_Sharma', 'wikiTitle': 'Karn Sharma'}
         known = {'KV Sharma': dict(page), 'KS Sharma': dict(page)}
-        drop_borrowed_pages({'KV Sharma': 'Karn Sharma', 'KS Sharma': 'Karan Sharma'}, known)
+        drop_borrowed_pages({'KV Sharma': 'Karn Sharma', 'KS Sharma': 'Karan Sharma'}, known, {})
         self.assertEqual(known, {'KV Sharma': page, 'KS Sharma': {}})
+
+    def test_an_identified_player_keeps_a_page_a_namesake_also_found(self):
+        page = {'wikiUrl': 'w/Amit_Singh_(cricketer)', 'wikiTitle': 'Amit Singh (cricketer)'}
+        known = {'A Singh': dict(page), 'Amit Singh': dict(page)}
+        drop_borrowed_pages({'A Singh': 'Amit Singh', 'Amit Singh': 'Amit Singh'}, known, {'A Singh': {'title': 'Amit Singh (cricketer)'}})
+        self.assertEqual(known, {'A Singh': page, 'Amit Singh': {}})
 
 
 if __name__ == '__main__':
