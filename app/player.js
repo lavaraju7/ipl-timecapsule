@@ -1,30 +1,49 @@
-﻿import { loadData, shell, imgOrFallback, statBars, acqLabel } from './js/common.js';
+import { page, param, setTitle, teamLink, mainTeam } from './js/common.js';
+import { esc, movement, number, price, yearRanges } from './js/format.js';
+import { colours, shortName } from './js/teams.js';
 
-(async () => {
-  const data = await loadData();
-  const id = new URLSearchParams(window.location.search).get('id');
-  const p = data.players.find(x=>x.id===id) || data.players[0];
+page('Players', (main, data) => {
+  const player = data.playerById.get(param('id'));
+  if (!player) {
+    main.innerHTML = '<section class="wrap opening"><h1>Player not found</h1><p><a href="./players.html">Search all players</a></p></section>';
+    return;
+  }
+  setTitle(player.fullName);
+  const { stats: s, timeline } = player;
+  const caps = data.seasons.flatMap(({ year, awards }) => [['orangeCap', 'Orange Cap', 'orange'], ['purpleCap', 'Purple Cap', 'purple']]
+    .filter(([key]) => awards[key]?.playerId === player.id).map(([, label, colour]) => ({ year, label, colour })));
 
-  document.body.innerHTML = `${shell('Players')}<main class="container">
-    <section class="hero">
-      <div class="player-head">${imgOrFallback(p.imageUrl,'avatar big')}<div><h1 style="margin:.2rem 0;">${p.name}</h1>
-      <div class="muted">${p.stats.matches} matches • ${p.stats.runs} runs • ${p.stats.wickets} wickets</div>
-      <div>${p.caps.orange?`<span class="tag orange">Orange Cap x${p.caps.orange}</span>`:''} ${p.caps.purple?`<span class="tag purple">Purple Cap x${p.caps.purple}</span>`:''}</div>
-      ${p.wikiUrl?`<div class="actions"><a href="${p.wikiUrl}" target="_blank">Wikipedia profile</a></div>`:''}
-      </div></div>
-    </section>
-    <section class="grid grid-2">
-      <article class="panel"><div class="panel-header">Career Stats</div><div class="panel-body">
-        <div class="stat-grid">
-          <div class="stat"><span>Matches</span><b>${p.stats.matches}</b></div><div class="stat"><span>Runs</span><b>${p.stats.runs}</b></div>
-          <div class="stat"><span>Bat Avg</span><b>${p.stats.battingAverage ?? '-'}</b></div><div class="stat"><span>SR</span><b>${p.stats.strikeRate ?? '-'}</b></div>
-          <div class="stat"><span>Wickets</span><b>${p.stats.wickets}</b></div><div class="stat"><span>Economy</span><b>${p.stats.economy ?? '-'}</b></div>
-          <div class="stat"><span>Bowling SR</span><b>${p.stats.bowlingStrikeRate ?? '-'}</b></div><div class="stat"><span>Catches</span><b>${p.stats.catches}</b></div>
-        </div>
-        <div style="margin-top:.7rem;">${statBars(p)}</div>
-      </div></article>
-      <article class="panel"><div class="panel-header">Timeline</div><div class="panel-body timeline">${p.timeline.map(t=>`<div class="tnode"><b>${t.year} • ${t.teamName}</b><div class="muted">${acqLabel[t.movement] || t.movement}${t.priceLabel?` • ${t.priceLabel}`:''}</div></div>`).join('')}</div></article>
-    </section>
-    <section class="panel" style="margin-top:.9rem;"><div class="panel-header">Achievements</div><div class="panel-body list">${(p.achievements?.length?p.achievements:[{title:'No major records tagged yet',value:''}]).map(a=>`<div class="item"><b>${a.title}</b><div class="muted">${a.value ?? ''}</div></div>`).join('')}</div></section>
-  </main>`;
-})();
+  main.innerHTML = `
+    <section class="banner person" style="${colours(mainTeam(player))}"><div class="wrap">
+      ${player.imageUrl ? `<img src="${esc(player.imageUrl)}" alt="${esc(player.fullName)}" width="190" height="230">` : ''}
+      <div><h1>${esc(player.fullName)}</h1>
+        <p class="lead">${s.matches ? `${number(s.matches)} ${s.matches === 1 ? 'match' : 'matches'}` : 'Yet to play an IPL match'}</p>
+        <p>${esc(yearRanges(timeline.map((t) => t.year)))}</p>
+        ${caps.length ? `<p class="won-caps">${caps.map((c) => `<span><span class="cap ${c.colour}"></span>${c.label} ${c.year}</span>`).join('')}</p>` : ''}
+        ${player.wikiUrl ? `<p><a href="${esc(player.wikiUrl)}">Wikipedia</a></p>` : ''}</div>
+    </div></section>
+    ${s.matches ? `<section class="wrap figures">
+      ${group('Batting', [['Runs', number(s.runs)], ['Average', number(s.battingAverage)], ['Strike rate', number(s.strikeRate)], ['Fours', number(s.fours)], ['Sixes', number(s.sixes)]], s.innings)}
+      ${group('Bowling', [['Wickets', number(s.wickets)], ['Economy', number(s.economy)], ['Balls per wicket', number(s.bowlingStrikeRate)], ['Runs conceded', number(s.bowlingRuns)]], s.bowlingBalls)}
+      ${group('Fielding', [['Catches', number(s.catches)], ['Run-outs', number(s.runOuts)], ['Stumpings', number(s.stumpings)]], s.catches || s.runOuts || s.stumpings)}
+    </section>` : ''}
+    <section class="wrap"><h2>Season by season</h2>${careerStrip(data, timeline)}
+      <table class="career"><thead><tr><th>Season</th><th>Team</th><th>How they joined</th><th class="n">Price</th></tr></thead><tbody>${
+        [...timeline].reverse().map((t) => `<tr><td><a href="./seasons.html?year=${t.year}">${t.year}</a></td><td>${teamLink(data, t.teamId, t.year)}</td>
+          <td>${movement(t.movement, t.source)}</td><td class="n">${esc(price(t)) || '–'}</td></tr>`).join('')}</tbody></table></section>`;
+});
+
+function group(title, figures, hasPlayed) {
+  if (!hasPlayed) return '';
+  const [[mainLabel, mainValue], ...rest] = figures;
+  return `<div><h2>${title}</h2><p class="big"><b>${mainValue}</b> ${mainLabel.toLowerCase()}</p>
+    <dl>${rest.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl></div>`;
+}
+
+/** One block per IPL season, in the colours of the team, blank for seasons away. */
+function careerStrip(data, timeline) {
+  return `<ol class="strip" aria-hidden="true">${data.seasons.map(({ year }) => {
+    const teams = timeline.filter((t) => t.year === year);
+    return `<li>${teams.length ? teams.map((t) => `<span style="${colours(t.teamId)}">${shortName(t.teamId)}</span>`).join('') : '<span class="away"></span>'}<small>’${String(year).slice(2)}</small></li>`;
+  }).join('')}</ol>`;
+}

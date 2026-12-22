@@ -44,19 +44,16 @@ Open [http://localhost:4173](http://localhost:4173)
 - The Cricsheet archive is cached: delete `data/raw/ipl_json.zip` first, or the build reuses old matches.
 - The build stops at the current calendar year. Set `IPL_END_SEASON` (e.g. `2027`) to include squads for a season that has been auctioned but not played.
 
-## Image enrichment tuning
+## Player photos
 
-Player image discovery can be expensive. By default each run attempts a limited number of new player lookups and caches results.
+Photos come from Wikipedia, and only from pages that are about a cricketer. Answers are stored in `data/raw/wiki_media_cache.json`, so a build only asks about new players. Delete the `playerPages` entry there to look everyone up again (about two minutes).
 
-- Default: `IPL_MEDIA_LOOKUPS=120`
-- To enrich more player images in one run:
+## Tests
 
 ```bash
-set IPL_MEDIA_LOOKUPS=400
-python scripts/build_ipl_dataset.py
+python scripts/test_build_ipl_dataset.py
+node --test scripts/test_format.mjs
 ```
-
-Re-running the script improves coverage over time due to cache reuse.
 
 ## Notes on consistency
 

@@ -1,6 +1,7 @@
 import unittest
+from collections import Counter
 from bs4 import BeautifulSoup
-from build_ipl_dataset import pick_price, pick_team, player_names, resolve, season_team, table_kind, table_rows, tx_from_html
+from build_ipl_dataset import drop_borrowed_pages, final_result, full_name, is_ipl_era_cricketer, pick_price, pick_team, player_names, resolve, season_team, table_kind, table_rows, tx_from_html
 
 LOOKUP = {
     'RG Sharma': {2025: {'Mumbai Indians'}, 2026: {'Mumbai Indians'}},
@@ -175,6 +176,34 @@ class SharedNameTest(unittest.TestCase):
             'Harmeet Singh (Rajasthan Royals)': {2013: {'Rajasthan Royals'}}}
         self.assertEqual(resolve('Harmeet Singh', lookup, 2013, 'Rajasthan Royals'), 'Harmeet Singh (Rajasthan Royals)')
         self.assertEqual(resolve('Harmeet Singh', lookup, 2013, 'Kings XI Punjab'), 'Harmeet Singh')
+
+
+class FinalResultTest(unittest.TestCase):
+    def test_reads_champion_and_runner_up_from_the_final_only(self):
+        info = {'event': {'stage': 'Final'}, 'teams': ['Gujarat Titans', 'Royal Challengers Bengaluru'],
+                'outcome': {'winner': 'Royal Challengers Bengaluru'}}
+        self.assertEqual(final_result(info), ('Royal Challengers Bengaluru', 'Gujarat Titans'))
+        self.assertIsNone(final_result({**info, 'event': {'stage': 'Qualifier 1'}}))
+
+
+class FullNameTest(unittest.TestCase):
+    def test_prefers_the_most_used_spelled_out_name(self):
+        self.assertEqual(full_name('V Kohli', Counter({'Virat Kohli': 9})), 'Virat Kohli')
+        self.assertEqual(full_name('SK Warne', Counter()), 'SK Warne')
+
+
+class PlayerPageTest(unittest.TestCase):
+    def test_only_accepts_pages_about_ipl_era_cricketers(self):
+        self.assertTrue(is_ipl_era_cricketer({'description': 'Indian cricketer (born 1988)'}))
+        self.assertFalse(is_ipl_era_cricketer({'description': 'English cricketer (born 1901)'}))
+        self.assertFalse(is_ipl_era_cricketer({'description': 'Topics referred to by the same term'}))
+        self.assertFalse(is_ipl_era_cricketer({}))
+
+    def test_a_redirect_does_not_lend_one_players_photo_to_another(self):
+        page = {'wikiUrl': 'w/Karn_Sharma', 'wikiTitle': 'Karn Sharma'}
+        known = {'KV Sharma': dict(page), 'KS Sharma': dict(page)}
+        drop_borrowed_pages({'KV Sharma': 'Karn Sharma', 'KS Sharma': 'Karan Sharma'}, known)
+        self.assertEqual(known, {'KV Sharma': page, 'KS Sharma': {}})
 
 
 if __name__ == '__main__':
