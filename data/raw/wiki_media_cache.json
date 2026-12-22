@@ -1,0 +1,722 @@
+{
+  "teams": {
+    "Royal Challengers Bengaluru": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/Royal_Challengers_Bengaluru_Logo.svg/330px-Royal_Challengers_Bengaluru_Logo.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Royal_Challengers_Bengaluru",
+      "wikiTitle": "Royal Challengers Bengaluru"
+    },
+    "Punjab Kings": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/Punjab_Kings_Logo.svg/330px-Punjab_Kings_Logo.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Punjab_Kings",
+      "wikiTitle": "Punjab Kings"
+    },
+    "Mumbai Indians": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cd/Mumbai_Indians_Logo.svg/330px-Mumbai_Indians_Logo.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Mumbai_Indians",
+      "wikiTitle": "Mumbai Indians"
+    },
+    "Kings XI Punjab": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/Punjab_Kings_Logo.svg/330px-Punjab_Kings_Logo.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Punjab_Kings",
+      "wikiTitle": "Punjab Kings"
+    },
+    "Gujarat Titans": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/0/09/Gujarat_Titans_Logo.svg/330px-Gujarat_Titans_Logo.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Gujarat_Titans",
+      "wikiTitle": "Gujarat Titans"
+    },
+    "Delhi Capitals": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2f/Delhi_Capitals.svg/330px-Delhi_Capitals.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Delhi_Capitals",
+      "wikiTitle": "Delhi Capitals"
+    },
+    "Gujarat Lions": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/c4/Gujarat_Lions.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Gujarat_Lions",
+      "wikiTitle": "Gujarat Lions"
+    },
+    "Pune Warriors India": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4a/Pune_Warriors_India_IPL_Logo.png/330px-Pune_Warriors_India_IPL_Logo.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Pune_Warriors_India",
+      "wikiTitle": "Pune Warriors India"
+    },
+    "Kolkata Knight Riders": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4c/Kolkata_Knight_Riders_Logo.svg/330px-Kolkata_Knight_Riders_Logo.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kolkata_Knight_Riders",
+      "wikiTitle": "Kolkata Knight Riders"
+    },
+    "Lucknow Super Giants": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/3/34/Lucknow_Super_Giants_Logo.svg/330px-Lucknow_Super_Giants_Logo.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Lucknow_Super_Giants",
+      "wikiTitle": "Lucknow Super Giants"
+    },
+    "Kochi Tuskers Kerala": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/9/96/Kochi_Tuskers_Kerala_Logo.svg/330px-Kochi_Tuskers_Kerala_Logo.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kochi_Tuskers_Kerala",
+      "wikiTitle": "Kochi Tuskers Kerala"
+    },
+    "Sunrisers Hyderabad": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/5/51/Sunrisers_Hyderabad_Logo.svg/330px-Sunrisers_Hyderabad_Logo.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sunrisers_Hyderabad",
+      "wikiTitle": "Sunrisers Hyderabad"
+    },
+    "Rising Pune Supergiant": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/9/9a/Rising_Pune_Supergiant.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rising_Pune_Supergiant",
+      "wikiTitle": "Rising Pune Supergiant"
+    },
+    "Deccan Chargers": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/a/a6/HyderabadDeccanChargers.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Deccan_Chargers",
+      "wikiTitle": "Deccan Chargers"
+    },
+    "Delhi Daredevils": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2f/Delhi_Capitals.svg/330px-Delhi_Capitals.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Delhi_Capitals",
+      "wikiTitle": "Delhi Capitals"
+    },
+    "Chennai Super Kings": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2b/Chennai_Super_Kings_Logo.svg/330px-Chennai_Super_Kings_Logo.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Chennai_Super_Kings",
+      "wikiTitle": "Chennai Super Kings"
+    },
+    "Rajasthan Royals": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5c/This_is_the_logo_for_Rajasthan_Royals%2C_a_cricket_team_playing_in_the_Indian_Premier_League_%28IPL%29.svg/330px-This_is_the_logo_for_Rajasthan_Royals%2C_a_cricket_team_playing_in_the_Indian_Premier_League_%28IPL%29.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rajasthan_Royals",
+      "wikiTitle": "Rajasthan Royals"
+    }
+  },
+  "players": {
+    "DA Warner": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Malcolm_X_on_stretcher.jpg/330px-Malcolm_X_on_stretcher.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/1965",
+      "wikiTitle": "1965"
+    },
+    "V Kohli": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Virat_Kohli_in_PMO_New_Delhi.jpg/330px-Virat_Kohli_in_PMO_New_Delhi.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Virat_Kohli",
+      "wikiTitle": "Virat Kohli"
+    },
+    "B Kumar": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Bhuvneshwar_kumar_With_Rashid_Zirak_%28Bhuvneshwar_Kumar_cropped%29.jpg/330px-Bhuvneshwar_kumar_With_Rashid_Zirak_%28Bhuvneshwar_Kumar_cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar",
+      "wikiTitle": "Bhuvneshwar Kumar"
+    },
+    "DJ Bravo": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Bravo_at_IIFA_2017_Green_Carpet.jpg/330px-Bravo_at_IIFA_2017_Green_Carpet.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Dwayne_Bravo",
+      "wikiTitle": "Dwayne Bravo"
+    },
+    "CH Gayle": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Two_views_of_Chris_Gayle_%2848020785077%29.jpg/330px-Two_views_of_Chris_Gayle_%2848020785077%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Chris_Gayle",
+      "wikiTitle": "Chris Gayle"
+    },
+    "HV Patel": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "RV Uthappa": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "YS Chahal": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/List_of_Punjab_Kings_records",
+      "wikiTitle": "List of Punjab Kings records"
+    },
+    "KL Rahul": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/KL_Rahul_at_Femina_Miss_India_2018_Grand_Finale_%28cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/KL_Rahul",
+      "wikiTitle": "KL Rahul"
+    },
+    "JC Buttler": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Jos_Buttler_in_2023.jpg/330px-Jos_Buttler_in_2023.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Jos_Buttler",
+      "wikiTitle": "Jos Buttler"
+    },
+    "Mohammed Shami": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Mohammed_Shami_Arjuna_Award_%28cropped%29.jpg/330px-Mohammed_Shami_Arjuna_Award_%28cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Mohammed_Shami",
+      "wikiTitle": "Mohammed Shami"
+    },
+    "Shubman Gill": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Shubman-Gill.jpg/330px-Shubman-Gill.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Shubman_Gill",
+      "wikiTitle": "Shubman Gill"
+    },
+    "MM Sharma": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/2018.01.06.17.47.32-Moeen_Ali_%2838876905344%29_%28cropped%29.jpg/330px-2018.01.06.17.47.32-Moeen_Ali_%2838876905344%29_%28cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Moeen_Ali",
+      "wikiTitle": "Moeen Ali"
+    },
+    "PP Ojha": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Rahul_Dravid_in_2024.jpg/330px-Rahul_Dravid_in_2024.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rahul_Dravid",
+      "wikiTitle": "Rahul Dravid"
+    },
+    "K Rabada": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/27/2026_IPL_logo.jpg/330px-2026_IPL_logo.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2026_Indian_Premier_League",
+      "wikiTitle": "2026 Indian Premier League"
+    },
+    "RP Singh": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/R._P._Singh.jpg/330px-R._P._Singh.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/R._P._Singh",
+      "wikiTitle": "R. P. Singh"
+    },
+    "KS Williamson": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Kane_Williamson_in_2019.jpg/330px-Kane_Williamson_in_2019.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kane_Williamson",
+      "wikiTitle": "Kane Williamson"
+    },
+    "SR Tendulkar": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg/330px-The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+      "wikiTitle": "Sachin Tendulkar"
+    },
+    "RD Gaikwad": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "SE Marsh": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/8/84/Indian_Premier_League_Official_Logo.svg/330px-Indian_Premier_League_Official_Logo.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League",
+      "wikiTitle": "Indian Premier League"
+    },
+    "M Morkel": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Praveen_Kumar.jpg/330px-Praveen_Kumar.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Praveen_Kumar_(cricketer)",
+      "wikiTitle": "Praveen Kumar (cricketer)"
+    },
+    "Imran Tahir": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Imran_Tahir.jpg/330px-Imran_Tahir.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Imran_Tahir",
+      "wikiTitle": "Imran Tahir"
+    },
+    "MEK Hussey": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Michael_Hussey_2022.jpg/330px-Michael_Hussey_2022.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Michael_Hussey",
+      "wikiTitle": "Michael Hussey"
+    },
+    "ML Hayden": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Matthew_Hayden_Image.jpg/330px-Matthew_Hayden_Image.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Matthew_Hayden",
+      "wikiTitle": "Matthew Hayden"
+    },
+    "AJ Tye": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/2018.02.03.20.38.56-AUSvNZL_T20_NZL_innings%2C_SCG-0001_%2838618205890%29_%28Tye_cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Andrew_Tye",
+      "wikiTitle": "Andrew Tye"
+    },
+    "Sohail Tanvir": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sohail_Tanvir_with_a_native_eagle_in_the_UAE.jpg/330px-Sohail_Tanvir_with_a_native_eagle_in_the_UAE.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sohail_Tanvir",
+      "wikiTitle": "Sohail Tanvir"
+    },
+    "Lasith Malinga": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Lasith_Malinga",
+      "wikiTitle": "Lasith Malinga"
+    },
+    "Prasidh Krishna": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Prasidh_Krishna",
+      "wikiTitle": "Prasidh Krishna"
+    },
+    "Sai Sudharsan": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sai_Sudharsan",
+      "wikiTitle": "Sai Sudharsan"
+    },
+    "MS Dhoni": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg/330px-MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/MS_Dhoni",
+      "wikiTitle": "MS Dhoni"
+    },
+    "RG Sharma": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg/330px-Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+      "wikiTitle": "Rohit Sharma"
+    },
+    "RA Jadeja": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/PM_Shri_Narendra_Modi_with_Ravindra_Jadeja_%28Cropped%29.jpg/330px-PM_Shri_Narendra_Modi_with_Ravindra_Jadeja_%28Cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ravindra_Jadeja",
+      "wikiTitle": "Ravindra Jadeja"
+    },
+    "KD Karthik": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Dinesh.Karthik.jpg/330px-Dinesh.Karthik.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Dinesh_Karthik",
+      "wikiTitle": "Dinesh Karthik"
+    },
+    "S Dhawan": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/SHIKHAR_DHAWAN_%2816005494418%29.jpg/330px-SHIKHAR_DHAWAN_%2816005494418%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Shikhar_Dhawan",
+      "wikiTitle": "Shikhar Dhawan"
+    },
+    "R Ashwin": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/The_Minister_of_State_for_Youth_Affairs_and_Sports_%28Independent_Charge%29%2C_Shri_Sarbananda_Sonowal_conferring_the_Arjuna_Award_on_cricketer_Ravichandran_Ashwin%2C_in_New_Delhi_on_July_31%2C_2015_cropped.jpg/330px-thumbnail.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin",
+      "wikiTitle": "Ravichandran Ashwin"
+    },
+    "SK Raina": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Sunny_Gavaskar_Sahara.jpg/330px-Sunny_Gavaskar_Sahara.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+      "wikiTitle": "Sunil Gavaskar"
+    },
+    "AT Rayudu": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Ambati_Rayudu.jpg/330px-Ambati_Rayudu.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ambati_Rayudu",
+      "wikiTitle": "Ambati Rayudu"
+    },
+    "AM Rahane": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5c/This_is_the_logo_for_Rajasthan_Royals%2C_a_cricket_team_playing_in_the_Indian_Premier_League_%28IPL%29.svg/330px-This_is_the_logo_for_Rajasthan_Royals%2C_a_cricket_team_playing_in_the_Indian_Premier_League_%28IPL%29.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rajasthan_Royals",
+      "wikiTitle": "Rajasthan Royals"
+    },
+    "SP Narine": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/List_of_2014_Indian_Premier_League_personnel_changes",
+      "wikiTitle": "List of 2014 Indian Premier League personnel changes"
+    },
+    "PP Chawla": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Shri_Harbhajan_Singh_2015.jpg/330px-Shri_Harbhajan_Singh_2015.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Harbhajan_Singh",
+      "wikiTitle": "Harbhajan Singh"
+    },
+    "KA Pollard": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/List_of_nicknames_used_in_cricket",
+      "wikiTitle": "List of nicknames used in cricket"
+    },
+    "AB de Villiers": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/AB_de_villiers_%28cropped%29.jpg/330px-AB_de_villiers_%28cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/AB_de_Villiers",
+      "wikiTitle": "AB de Villiers"
+    },
+    "SV Samson": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Ajinkya_Rahane_2016_%28cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ajinkya_Rahane",
+      "wikiTitle": "Ajinkya Rahane"
+    },
+    "YK Pathan": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "MK Pandey": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/BCCI_Corporate_Trophy",
+      "wikiTitle": "BCCI Corporate Trophy"
+    },
+    "SA Yadav": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/27/2026_IPL_logo.jpg/330px-2026_IPL_logo.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2026_Indian_Premier_League",
+      "wikiTitle": "2026 Indian Premier League"
+    },
+    "WP Saha": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "AR Patel": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/1/19/TATA_IPL_2024_Logo.png/330px-TATA_IPL_2024_Logo.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+      "wikiTitle": "2024 Indian Premier League"
+    },
+    "Harbhajan Singh": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Shri_Harbhajan_Singh_2015.jpg/330px-Shri_Harbhajan_Singh_2015.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Harbhajan_Singh",
+      "wikiTitle": "Harbhajan Singh"
+    },
+    "A Mishra": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Amit_Mishra.jpg/330px-Amit_Mishra.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Amit_Mishra",
+      "wikiTitle": "Amit Mishra"
+    },
+    "HH Pandya": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "F du Plessis": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/1/18/2025_IPL_logo.png/330px-2025_IPL_logo.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2025_Indian_Premier_League",
+      "wikiTitle": "2025 Indian Premier League"
+    },
+    "G Gambhir": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/8/84/Indian_Premier_League_Official_Logo.svg/330px-Indian_Premier_League_Official_Logo.svg.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League",
+      "wikiTitle": "Indian Premier League"
+    },
+    "JJ Bumrah": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Shibani_Dandekar_on_DLF_IPL_Extraaa_Innings_show_%285%29.jpg/330px-Shibani_Dandekar_on_DLF_IPL_Extraaa_Innings_show_%285%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Isa_Guha",
+      "wikiTitle": "Isa Guha"
+    },
+    "UT Yadav": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/2025_in_India",
+      "wikiTitle": "2025 in India"
+    },
+    "KH Pandya": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "SR Watson": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/RR_team_2.jpg/330px-RR_team_2.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/List_of_Rajasthan_Royals_cricketers",
+      "wikiTitle": "List of Rajasthan Royals cricketers"
+    },
+    "DA Miller": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/D._A._Miller",
+      "wikiTitle": "D. A. Miller"
+    },
+    "GJ Maxwell": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "Sandeep Sharma": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sandeep_Sharma",
+      "wikiTitle": "Sandeep Sharma"
+    },
+    "Rashid Khan": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Rashid_Khan.jpg/330px-Rashid_Khan.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rashid_Khan",
+      "wikiTitle": "Rashid Khan"
+    },
+    "AD Russell": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a2/TATA_IPL_2023_Logo.png/330px-TATA_IPL_2023_Logo.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2023_Indian_Premier_League",
+      "wikiTitle": "2023 Indian Premier League"
+    },
+    "PA Patel": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Shri_Harbhajan_Singh_2015.jpg/330px-Shri_Harbhajan_Singh_2015.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Harbhajan_Singh",
+      "wikiTitle": "Harbhajan Singh"
+    },
+    "SS Iyer": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/2025_ICC_Champions_Trophy",
+      "wikiTitle": "2025 ICC Champions Trophy"
+    },
+    "Yuvraj Singh": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Yuvraj_Singh_appointed_as_Ulysse_Nardin_watch_brand_ambassador.jpeg/330px-Yuvraj_Singh_appointed_as_Ulysse_Nardin_watch_brand_ambassador.jpeg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Yuvraj_Singh",
+      "wikiTitle": "Yuvraj Singh"
+    },
+    "RR Pant": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/27/2026_IPL_logo.jpg/330px-2026_IPL_logo.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2026_Indian_Premier_League",
+      "wikiTitle": "2026 Indian Premier League"
+    },
+    "MA Agarwal": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a2/TATA_IPL_2023_Logo.png/330px-TATA_IPL_2023_Logo.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2023_Indian_Premier_League",
+      "wikiTitle": "2023 Indian Premier League"
+    },
+    "DJ Hooda": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Piyush_Chawla_fielding.jpg/330px-Piyush_Chawla_fielding.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2020_Chennai_Super_Kings_season",
+      "wikiTitle": "2020 Chennai Super Kings season"
+    },
+    "Ishan Kishan": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ishan_Kishan.jpg/330px-Ishan_Kishan.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ishan_Kishan",
+      "wikiTitle": "Ishan Kishan"
+    },
+    "SL Malinga": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg/330px-Lasith_Malinga_tossing_a_cricket_ball_at_practice.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Lasith_Malinga",
+      "wikiTitle": "Lasith Malinga"
+    },
+    "TA Boult": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "N Rana": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Nitish_Rana",
+      "wikiTitle": "Nitish Rana"
+    },
+    "P Kumar": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/P._Kumar",
+      "wikiTitle": "P. Kumar"
+    },
+    "I Sharma": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg/330px-Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+      "wikiTitle": "Rohit Sharma"
+    },
+    "Q de Kock": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/STEVE_SMITH_%2811705303043%29.jpg/330px-STEVE_SMITH_%2811705303043%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)",
+      "wikiTitle": "Steve Smith (cricketer)"
+    },
+    "JD Unadkat": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "MP Stoinis": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "NV Ojha": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "Mohammed Siraj": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Mohammad_Siraj_%28cropped%29.jpg/330px-Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Mohammad_Siraj_%28cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Mohammed_Siraj",
+      "wikiTitle": "Mohammed Siraj"
+    },
+    "R Tewatia": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/1/19/TATA_IPL_2024_Logo.png/330px-TATA_IPL_2024_Logo.png",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League",
+      "wikiTitle": "2024 Indian Premier League"
+    },
+    "Mandeep Singh": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Mandeep_Singh_2019.jpg/330px-Mandeep_Singh_2019.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Mandeep_Singh",
+      "wikiTitle": "Mandeep Singh"
+    },
+    "SN Thakur": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Shardul_Thakur",
+      "wikiTitle": "Shardul Thakur"
+    },
+    "BB McCullum": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Brendon_McCullum_ONZM_%28cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Brendon_McCullum",
+      "wikiTitle": "Brendon McCullum"
+    },
+    "M Vijay": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Murali_Vijay_1_%28cropped%29.jpg/330px-Murali_Vijay_1_%28cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Murali_Vijay",
+      "wikiTitle": "Murali Vijay"
+    },
+    "R Vinay Kumar": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Vinay_Kumar_%28cricketer%29.jpg/330px-Vinay_Kumar_%28cricketer%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Vinay_Kumar",
+      "wikiTitle": "Vinay Kumar"
+    },
+    "V Sehwag": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Virender_Sehwag_at_the_NDTV_Marks_for_Sports_event_13.jpg/330px-Virender_Sehwag_at_the_NDTV_Marks_for_Sports_event_13.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Virender_Sehwag",
+      "wikiTitle": "Virender Sehwag"
+    },
+    "IK Pathan": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Irfan_Pathan72.jpg/330px-Irfan_Pathan72.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Irfan_Pathan",
+      "wikiTitle": "Irfan Pathan"
+    },
+    "Kuldeep Yadav": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Kuldeep_Yadav_in_PMO_New_Delhi.jpg/330px-Kuldeep_Yadav_in_PMO_New_Delhi.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kuldeep_Yadav",
+      "wikiTitle": "Kuldeep Yadav"
+    },
+    "SPD Smith": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/STEVE_SMITH_%2811705303043%29.jpg/330px-STEVE_SMITH_%2811705303043%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)",
+      "wikiTitle": "Steve Smith (cricketer)"
+    },
+    "RA Tripathi": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/e/ee/BiggBoss5.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_5",
+      "wikiTitle": "Bigg Boss (Hindi TV series) season 5"
+    },
+    "Z Khan": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/MOHAMMAD_ASIF_%284246253787%29.jpg/330px-MOHAMMAD_ASIF_%284246253787%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Mohammad_Asif_(cricketer)",
+      "wikiTitle": "Mohammad Asif (cricketer)"
+    },
+    "JH Kallis": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Jacques_Kallis_6.jpg/330px-Jacques_Kallis_6.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Jacques_Kallis",
+      "wikiTitle": "Jacques Kallis"
+    },
+    "DL Chahar": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sanju_Samson_in_PMO_New_Delhi.jpg/330px-Sanju_Samson_in_PMO_New_Delhi.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sanju_Samson",
+      "wikiTitle": "Sanju Samson"
+    },
+    "MK Tiwary": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/2025_in_Indian_sports",
+      "wikiTitle": "2025 in Indian sports"
+    },
+    "DW Steyn": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Dale_Steyn_YM.jpg/330px-Dale_Steyn_YM.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Dale_Steyn",
+      "wikiTitle": "Dale Steyn"
+    },
+    "N Pooran": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Nicholas_Pooran",
+      "wikiTitle": "Nicholas Pooran"
+    },
+    "R Bhatia": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Virat_Kohli_in_PMO_New_Delhi.jpg/330px-Virat_Kohli_in_PMO_New_Delhi.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Virat_Kohli",
+      "wikiTitle": "Virat Kohli"
+    },
+    "STR Binny": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "KM Jadhav": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Yuzvendra_Chahal_in_PMO_New_Delhi.jpg/330px-Yuzvendra_Chahal_in_PMO_New_Delhi.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal",
+      "wikiTitle": "Yuzvendra Chahal"
+    },
+    "S Badrinath": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Subramaniam_Badrinath.JPG/330px-Subramaniam_Badrinath.JPG",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Subramaniam_Badrinath",
+      "wikiTitle": "Subramaniam Badrinath"
+    },
+    "DS Kulkarni": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "AJ Finch": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/AARON_FINCH_%286299558883%29.jpg/330px-AARON_FINCH_%286299558883%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Aaron_Finch",
+      "wikiTitle": "Aaron Finch"
+    },
+    "SS Tiwary": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "DR Smith": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/DAVID_MILLER_%2815704846295%29.jpg/330px-DAVID_MILLER_%2815704846295%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/David_Miller_(South_African_cricketer)",
+      "wikiTitle": "David Miller (South African cricketer)"
+    },
+    "JA Morkel": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kent_County_Cricket_Club_in_2019",
+      "wikiTitle": "Kent County Cricket Club in 2019"
+    },
+    "KV Sharma": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Ranji_trophy.jpg/330px-Ranji_trophy.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Ranji_Trophy_Group_A",
+      "wikiTitle": "2019–20 Ranji Trophy Group A"
+    },
+    "SO Hetmyer": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Shimron_Hetmyer.jpg/330px-Shimron_Hetmyer.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Shimron_Hetmyer",
+      "wikiTitle": "Shimron Hetmyer"
+    },
+    "R Dravid": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Rahul_Dravid_in_2024.jpg/330px-Rahul_Dravid_in_2024.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Rahul_Dravid",
+      "wikiTitle": "Rahul Dravid"
+    },
+    "A Nehra": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/27/2026_IPL_logo.jpg/330px-2026_IPL_logo.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2026_Indian_Premier_League",
+      "wikiTitle": "2026 Indian Premier League"
+    },
+    "Arshdeep Singh": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Arshdeep_Singh_Family_%28Cropped%29.jpg/330px-Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Arshdeep_Singh_Family_%28Cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Arshdeep_Singh",
+      "wikiTitle": "Arshdeep Singh"
+    },
+    "R Parag": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Riyan_Parag",
+      "wikiTitle": "Riyan Parag"
+    },
+    "CV Varun": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "S Dube": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/2/27/2026_IPL_logo.jpg/330px-2026_IPL_logo.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2026_Indian_Premier_League",
+      "wikiTitle": "2026 Indian Premier League"
+    },
+    "KK Nair": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg/330px-M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/M._A._Chidambaram_Stadium",
+      "wikiTitle": "M. A. Chidambaram Stadium"
+    },
+    "JP Duminy": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/JP_DUMINY_%2815681049126%29.jpg/330px-JP_DUMINY_%2815681049126%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/JP_Duminy",
+      "wikiTitle": "JP Duminy"
+    },
+    "EJG Morgan": {
+      "imageUrl": null,
+      "wikiUrl": null,
+      "wikiTitle": null
+    },
+    "Abhishek Sharma": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Abhishek_Sharma",
+      "wikiTitle": "Abhishek Sharma"
+    },
+    "Ravi Bishnoi": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ravi_Bishnoi",
+      "wikiTitle": "Ravi Bishnoi"
+    },
+    "CH Morris": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/PokerTableOpenSource.jpg/330px-PokerTableOpenSource.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Online_gambling",
+      "wikiTitle": "Online gambling"
+    },
+    "AC Gilchrist": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Adam_Gilchrist_of_Australia_%28cropped%29.jpg/330px-Adam_Gilchrist_of_Australia_%28cropped%29.jpg",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Adam_Gilchrist",
+      "wikiTitle": "Adam Gilchrist"
+    },
+    "Vaibhav Sooryavanshi": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Vaibhav_Suryavanshi_meets_PM_Modi.jpg/330px-Vaibhav_Suryavanshi_meets_PM_Modi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Vaibhav_Sooryavanshi",
+      "wikiTitle": "Vaibhav Sooryavanshi"
+    },
+    "D Padikkal": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Devdutt_Padikkal.jpg/330px-Devdutt_Padikkal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Devdutt_Padikkal",
+      "wikiTitle": "Devdutt Padikkal"
+    },
+    "Washington Sundar": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Washington_Sundar.jpg/330px-Washington_Sundar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Washington_Sundar",
+      "wikiTitle": "Washington Sundar"
+    },
+    "M Prasidh Krishna": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/27/2026_IPL_logo.jpg/330px-2026_IPL_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/2026_Indian_Premier_League",
+      "wikiTitle": "2026 Indian Premier League"
+    },
+    "B Sai Sudharsan": {
+      "imageUrl": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sai_Sudharsan",
+      "wikiTitle": "Sai Sudharsan"
+    },
+    "V Suryavanshi": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Vaibhav_Suryavanshi_meets_PM_Modi.jpg/330px-Vaibhav_Suryavanshi_meets_PM_Modi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Vaibhav_Sooryavanshi",
+      "wikiTitle": "Vaibhav Sooryavanshi"
+    }
+  },
+  "updatedAt": "2026-12-22T10:35:57.897235+00:00"
+}

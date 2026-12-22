@@ -1,0 +1,10 @@
+﻿{
+  "name": "ipl-timecapsule",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Timeline-first IPL archive app with scraper-backed static dataset",
+  "scripts": {
+    "build:data": "python scripts/build_ipl_dataset.py",
+    "start": "python -m http.server 4173 --directory app"
+  }
+}

@@ -1,0 +1,3 @@
+__pycache__/
+# Downloaded from Cricsheet by the build script
+data/raw/ipl_json.zip
